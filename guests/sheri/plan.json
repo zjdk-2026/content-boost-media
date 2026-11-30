@@ -3,186 +3,359 @@
  "edit": "6aaf822bf8b5752816a859a4",
  "pieces": [
   {
-   "from": 154004,
-   "to": 156603,
+   "from": 218166,
+   "to": 221537,
    "who": "guest",
-   "text": "my breakthrough moment it's not like a",
-   "role": "body"
+   "text": "I built this life that looked so great on paper.",
+   "role": "cold",
+   "shots": [
+    [
+     218166,
+     "hook_kaz"
+    ]
+   ]
   },
   {
-   "from": 157195,
-   "to": 162447,
+   "from": 224848,
+   "to": 226718,
    "who": "guest",
-   "text": "marketing strategy or like a business tactic, it's more like a personal realization.",
-   "role": "body"
+   "text": "I'm absolutely exhausted",
+   "role": "cold",
+   "shots": [
+    [
+     224848,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
+   "from": 5932,
+   "to": 8154,
+   "who": "zac",
+   "text": "ask them, what is their biggest breakthrough moment?",
+   "role": "question",
+   "shots": [
+    [
+     5932,
+     "zac"
+    ]
+   ]
   },
   {
    "from": 164628,
    "to": 167649,
    "who": "guest",
    "text": "even after building successful businesses",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     164628,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 168679,
    "to": 170990,
    "who": "guest",
    "text": "and helping thousands of people",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     168679,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 171530,
    "to": 173891,
    "who": "guest",
    "text": "over the years, I realized I was still operating",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     171530,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 174951,
    "to": 176672,
    "who": "guest",
    "text": "from like survival mode.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     174951,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 188710,
    "to": 193181,
    "who": "guest",
    "text": "in twenty twenty four my husband became very ill and eventually passed away.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     188710,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 194581,
    "to": 198922,
    "who": "guest",
    "text": "And that period in my life forced me to really slow down",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     194581,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 218016,
    "to": 221537,
    "who": "guest",
    "text": "And I built this life that looked so great on paper.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     218016,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 223037,
    "to": 226718,
    "who": "guest",
    "text": "but internally I realized that I'm absolutely exhausted",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     223037,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 232630,
    "to": 234359,
    "who": "guest",
    "text": "constantly operating from go mode.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     232630,
+     "kaz"
+    ]
+   ]
   },
   {
-   "from": 237201,
+   "from": 234720,
+   "to": 236000,
+   "who": "guest",
+   "text": "And that was like a",
+   "role": "body",
+   "shots": [
+    [
+     234720,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 237341,
    "to": 239321,
    "who": "guest",
-   "text": "a real breakthrough for me",
-   "role": "body"
+   "text": "real breakthrough for me",
+   "role": "body",
+   "shots": [
+    [
+     237341,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 241482,
+   "to": 245543,
+   "who": "guest",
+   "text": "And then I started asking bigger questions like",
+   "role": "body",
+   "shots": [
+    [
+     241482,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 252841,
+   "to": 255662,
+   "who": "guest",
+   "text": "how do I actually wanna live my life right now.",
+   "role": "body",
+   "shots": [
+    [
+     252841,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 260664,
    "to": 262034,
    "who": "guest",
    "text": "deciding to sell my home,",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     260664,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 262755,
    "to": 264045,
    "who": "guest",
    "text": "simplifying my life,",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     262755,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 265126,
    "to": 268627,
    "who": "guest",
    "text": "stepping into a fully nomadic lifestyle.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     265126,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 281938,
    "to": 285700,
    "who": "guest",
    "text": "I'm not a digital nomad, I am a digital slow mad.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     281938,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 305138,
    "to": 307660,
    "who": "guest",
    "text": "ironically once I stopped building",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     305138,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 308921,
    "to": 311883,
    "who": "guest",
    "text": "from survival and started building",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     308921,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 314185,
    "to": 315926,
    "who": "guest",
    "text": "from a different point of view",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     314185,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 320891,
    "to": 324083,
    "who": "guest",
    "text": "that my businesses continue to flourish.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     320891,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 3491067,
    "to": 3497705,
    "who": "guest",
    "text": "you are allowed to redesign your life, your business, you're allowed to redesign your priorities at any time",
-   "role": "payoff"
+   "role": "payoff",
+   "shots": [
+    [
+     3491067,
+     "kaz"
+    ]
+   ]
   }
  ],
  "hook": {
   "kicker": "SHERI'S BREAKTHROUGH",
-  "line": "I stopped building from survival mode."
+  "lines": [
+   "GREAT ON PAPER.",
+   "ABSOLUTELY EXHAUSTED"
+  ],
+  "line": "Great on paper. Absolutely exhausted."
  },
  "label": {
   "name": "SHERI BURKE",
-  "role": "FOUNDER & CEO, INTERNATIONAL PATIENT FACILITATORS"
+  "role": "FOUNDER & CEO, INTERNATIONAL PATIENT FACILITATORS",
+  "v": 164928
  },
  "cards": [
   {
    "v": 175752,
    "big": "SURVIVAL MODE",
-   "dur_s": 2.0
-  },
-  {
-   "v": 188860,
-   "big": "2024",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
    "v": 233850,
    "big": "GO MODE",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
    "v": 284399,
    "big": "DIGITAL SLOW MAD",
-   "dur_s": 2.0
-  },
-  {
-   "v": 3491067,
-   "big": "YOU ARE ALLOWED TO REDESIGN YOUR LIFE",
-   "dur_s": 2.4
+   "dur": 2.0
   }
  ],
  "notes": "Question = Zac's show-intro line 6623-8154 (reviewer fallback), audio over Sheri.",
@@ -217,22 +390,39 @@
   ],
   [
    258164,
-   96858
+   111837
   ],
   [
    3488567,
-   165277
+   180256
   ]
  ],
  "blen": [
   6531,
-  90317,
+  105296,
   68419,
   11638
  ],
  "source_duration": 3519876,
- "source_edit_clone": "6b08223d81c3c72fbb845d1d",
- "export_id": "6b08226306658040ade31dcb",
+ "source_edit_clone": "6b0d5927d709641eef3c61e1",
+ "export_id": "6b0d5934a4e7074aed2ccadf",
  "export_status": "COMPLETED",
- "export_title": "BMP SHERI BM01 source"
+ "export_title": "BMP SHERI BM01 source",
+ "label_at_v": true,
+ "open_loop": [
+  "THE QUESTIONS SHE SAYS",
+  "TO ASK AFTER A LOSS."
+ ],
+ "zac_label": {
+  "v": 6000,
+  "dur": 2.0,
+  "y": 960
+ },
+ "blinks": [
+  [
+   3.66,
+   3.84,
+   3.6
+  ]
+ ]
 }

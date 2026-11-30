@@ -3,181 +3,373 @@
  "edit": "6aff964a3a1ece1545f2017f",
  "pieces": [
   {
-   "from": 125168,
-   "to": 126833,
-   "who": "zac",
-   "text": "What has been your biggest breakthrough moment?",
-   "role": "question"
-  },
-  {
-   "from": 140674,
-   "to": 143757,
-   "who": "guest",
-   "text": "in my early days, decades ago now, I took over a team",
-   "role": "body"
-  },
-  {
-   "from": 160561,
-   "to": 162383,
-   "who": "guest",
-   "text": "sixteen of the eighteen were fantastic.",
-   "role": "body"
-  },
-  {
-   "from": 173028,
-   "to": 181693,
-   "who": "guest",
-   "text": "Now let me tell you about two of them. One really didn't want to do much work at all and clearly wasn't doing much.",
-   "role": "body"
-  },
-  {
-   "from": 182723,
-   "to": 184435,
-   "who": "guest",
-   "text": "someone else decided and they told me",
-   "role": "body"
-  },
-  {
-   "from": 187267,
-   "to": 191209,
-   "who": "guest",
-   "text": "Mark, I don't have to follow the business plan. I do my own thing.",
-   "role": "body"
-  },
-  {
-   "from": 215336,
-   "to": 218019,
-   "who": "guest",
-   "text": "they were taking up a lot of my time and energy.",
-   "role": "body"
-  },
-  {
-   "from": 218218,
-   "to": 224464,
-   "who": "guest",
-   "text": "And here's the thing I don't think we realize. They take up your time and energy when you're away from work.",
-   "role": "body"
-  },
-  {
-   "from": 225003,
-   "to": 231509,
-   "who": "guest",
-   "text": "So there I was in the Blue Mountains west of Sydney for a wonderful weekend with my wife, it was her birthday,",
-   "role": "body"
-  },
-  {
-   "from": 237113,
+   "from": 238574,
    "to": 241387,
    "who": "guest",
-   "text": "and she said to me, Mark, if all you're doing is thinking about work.",
-   "role": "body"
+   "text": "Mark, if all you're doing is thinking about work.",
+   "role": "cold",
+   "shots": [
+    [
+     238574,
+     "hook_kaz"
+    ]
+   ]
   },
   {
    "from": 242368,
    "to": 243610,
    "who": "guest",
    "text": "We may as well go home.",
-   "role": "body"
+   "role": "cold",
+   "shots": [
+    [
+     242368,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
+   "from": 125168,
+   "to": 126833,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment?",
+   "role": "question",
+   "shots": [
+    [
+     125168,
+     "zac"
+    ]
+   ]
+  },
+  {
+   "from": 142505,
+   "to": 143757,
+   "who": "guest",
+   "text": "I took over a team",
+   "role": "body",
+   "shots": [
+    [
+     142505,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 160561,
+   "to": 162383,
+   "who": "guest",
+   "text": "sixteen of the eighteen were fantastic.",
+   "role": "body",
+   "shots": [
+    [
+     160561,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 173028,
+   "to": 179702,
+   "who": "guest",
+   "text": "Now let me tell you about two of them. One really didn't want to do much work at all",
+   "role": "body",
+   "shots": [
+    [
+     173028,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 182723,
+   "to": 184435,
+   "who": "guest",
+   "text": "someone else decided and they told me",
+   "role": "body",
+   "shots": [
+    [
+     182723,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 187267,
+   "to": 191209,
+   "who": "guest",
+   "text": "Mark, I don't have to follow the business plan. I do my own thing.",
+   "role": "body",
+   "shots": [
+    [
+     187267,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 218218,
+   "to": 224464,
+   "who": "guest",
+   "text": "And here's the thing I don't think we realize. They take up your time and energy when you're away from work.",
+   "role": "body",
+   "shots": [
+    [
+     218218,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 225003,
+   "to": 229366,
+   "who": "guest",
+   "text": "So there I was in the Blue Mountains west of Sydney for a wonderful weekend",
+   "role": "body",
+   "shots": [
+    [
+     225003,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 237113,
+   "to": 241387,
+   "who": "guest",
+   "text": "and she said to me, Mark, if all you're doing is thinking about work.",
+   "role": "body",
+   "shots": [
+    [
+     237113,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 242368,
+   "to": 243610,
+   "who": "guest",
+   "text": "We may as well go home.",
+   "role": "body",
+   "shots": [
+    [
+     242368,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 246440,
    "to": 248003,
    "who": "guest",
    "text": "everything flashed before my eyes.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     246440,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 249233,
    "to": 250965,
    "who": "guest",
    "text": "my marriage is over.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     249233,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 252415,
    "to": 255398,
    "who": "guest",
    "text": "But this was a wake up call that I wasn't even present.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     252415,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 257648,
    "to": 259601,
    "who": "guest",
    "text": "I knew there I had to do something.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     257648,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 263683,
+   "to": 265965,
+   "who": "guest",
+   "text": "I went to workshops and presentations,",
+   "role": "body",
+   "shots": [
+    [
+     263683,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 274586,
+   "to": 277618,
+   "who": "guest",
+   "text": "But they were just handy hints and general ideas.",
+   "role": "body",
+   "shots": [
+    [
+     274586,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 283919,
+   "to": 287821,
+   "who": "guest",
+   "text": "What do you actually say to get the maximum impact?",
+   "role": "body",
+   "shots": [
+    [
+     283919,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 303160,
    "to": 305812,
    "who": "guest",
    "text": "my breakthrough moment was writing a script.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     303160,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 309572,
    "to": 312523,
    "who": "guest",
    "text": "These are the words you've got to say that come out your mouth.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     309572,
+     "kaz"
+    ]
+   ]
   },
   {
-   "from": 333280,
+   "from": 333030,
    "to": 336694,
    "who": "guest",
-   "text": "a truly difficult person doesn't care how you feel.",
-   "role": "body"
+   "text": "Well, a truly difficult person doesn't care how you feel.",
+   "role": "body",
+   "shots": [
+    [
+     333030,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 336873,
    "to": 339956,
    "who": "guest",
    "text": "So writing a script where I could actually state the facts,",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     336873,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 340916,
+   "to": 343940,
+   "who": "guest",
+   "text": "what the problem is, and this is what I expect from you,",
+   "role": "body",
+   "shots": [
+    [
+     340916,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 344559,
+   "to": 349452,
+   "who": "guest",
+   "text": "and then learning how to do this little thing, which I like to zip of the mouth up, you know, shut up.",
+   "role": "body",
+   "shots": [
+    [
+     344559,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 357760,
    "to": 361883,
    "who": "guest",
    "text": "if you say it well, what I call tactfully assertive, you will get results.",
-   "role": "payoff"
+   "role": "payoff",
+   "shots": [
+    [
+     357760,
+     "kaz"
+    ]
+   ]
   }
  ],
  "hook": {
   "kicker": "MARK'S BREAKTHROUGH",
-  "line": "Difficult staff? I wrote a script."
+  "lines": [
+   "MY WIFE:",
+   "WE MAY AS WELL GO HOME"
+  ],
+  "line": "My wife: we may as well go home."
  },
  "label": {
   "name": "MARK McPHERSON",
-  "role": "TOUGH CONVERSATIONS TRAINER"
+  "role": "TOUGH CONVERSATIONS TRAINER",
+  "v": 142805
  },
  "cards": [
   {
    "v": 160561,
    "big": "16 OF THE 18",
    "small": "WERE FANTASTIC",
-   "dur_s": 2.0,
-   "t": 5.8
+   "dur": 2.0
   },
   {
    "v": 189828,
    "big": "I DO MY OWN THING.",
-   "dur_s": 2.0
-  },
-  {
-   "v": 242368,
-   "big": "WE MAY AS WELL GO HOME.",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
    "v": 304330,
    "big": "WRITING A SCRIPT.",
-   "dur_s": 2.0
-  },
-  {
-   "v": 359741,
-   "big": "TACTFULLY ASSERTIVE",
-   "dur_s": 2.0
+   "dur": 2.0
   }
  ],
  "notes": " | Edge fixes: p4 to 184434->184435; p9 to 241386->241387",
@@ -211,23 +403,55 @@
    71051
   ],
   [
-   300660,
+   263300,
    120316
   ],
   [
+   283500,
+   135216
+  ],
+  [
+   300660,
+   140016
+  ],
+  [
    330780,
-   134679
+   154379
   ]
  ],
  "blen": [
   71041,
   49265,
+  14900,
+  4800,
   14363,
   33603
  ],
  "source_duration": 4293389,
- "source_edit_clone": "6b0822025ac40158ff98e46b",
- "export_id": "6b0822265ac40158ff98e49c",
+ "source_edit_clone": "6b0d5c20a98800bbdc98ab50",
+ "export_id": "6b0d5c2bbc1615caa478b24c",
  "export_status": "COMPLETED",
- "export_title": "BMP MARKMC BM01 source"
+ "export_title": "BMP MARKMC BM01 source",
+ "label_at_v": true,
+ "open_loop": [
+  "THE 3 THINGS DIFFICULT PEOPLE",
+  "HAVE IN COMMON."
+ ],
+ "zac_label": {
+  "v": 125250,
+  "dur": 1.6,
+  "y": 960
+ },
+ "blinks": [
+  [
+   2.36,
+   2.62,
+   2.31
+  ],
+  [
+   4.08,
+   4.45,
+   4.04
+  ]
+ ]
 }

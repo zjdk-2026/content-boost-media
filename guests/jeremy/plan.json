@@ -3,142 +3,261 @@
  "edit": "6a02d3c27360d2d9c351d437",
  "pieces": [
   {
+   "from": 147967,
+   "to": 153892,
+   "who": "guest",
+   "text": "you need to change your lifestyle otherwise you'll be back here in 12 months time but you'll probably be dead.",
+   "role": "cold",
+   "shots": [
+    [
+     147967,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
    "from": 83471,
    "to": 86388,
    "who": "zac",
    "text": "What has been your biggest breakthrough moment thus far?",
-   "role": "question"
+   "role": "question",
+   "shots": [
+    [
+     83471,
+     "kaz"
+    ],
+    [
+     85581,
+     "zac"
+    ]
+   ]
   },
   {
    "from": 98693,
-   "to": 104991,
+   "to": 102299,
    "who": "guest",
-   "text": "I was financial planning, working 70 to 80 hours a week, usually 72 to 76 hours a week.",
-   "role": "body"
-  },
-  {
-   "from": 105632,
-   "to": 107353,
-   "who": "guest",
-   "text": "And I actually had a heart attack.",
-   "role": "body"
+   "text": "I was financial planning, working 70 to 80 hours a week,",
+   "role": "body",
+   "shots": [
+    [
+     98693,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 112095,
    "to": 113725,
    "who": "guest",
    "text": "I was 33 when I had a heart attack.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     112095,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 114565,
-   "to": 120807,
+   "to": 116146,
    "who": "guest",
-   "text": "But I'd been ignoring illness, I'd been ignoring the things where I was sort of working too hard, working long hours,",
-   "role": "body"
+   "text": "But I'd been ignoring illness,",
+   "role": "body",
+   "shots": [
+    [
+     114565,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 122227,
    "to": 127569,
    "who": "guest",
    "text": "hearing the voices of complaint from my family and friends saying that I was never available.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     122227,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 128489,
    "to": 130680,
    "who": "guest",
    "text": "But I just continued to chase the money.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     128489,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 132450,
    "to": 140600,
    "who": "guest",
    "text": "And when you're lying down on an operating table about to undergo heart surgery and you go, yay me, I've got all the money",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     132450,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 142322,
    "to": 144724,
    "who": "guest",
    "text": "but I'd give it all up for good health.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     142322,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 145464,
    "to": 153892,
    "who": "guest",
    "text": "And the surgeon who's about to do the surgery says, you need to change your lifestyle otherwise you'll be back here in 12 months time but you'll probably be dead.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     145464,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 161094,
    "to": 165699,
    "who": "guest",
    "text": "I got young kids in primary school. I'd actually like to spend some time with them. I'd like to see them grow up.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     161094,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 399399,
+   "to": 403002,
+   "who": "guest",
+   "text": "I sold my seven bedroom mansion, moved to a little beach shack,",
+   "role": "body",
+   "shots": [
+    [
+     399399,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 405463,
    "to": 408225,
    "who": "guest",
    "text": "I made up my mind I was only going to work six hours a day.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     405463,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 417593,
    "to": 421274,
    "who": "guest",
    "text": "I'd pick up my kids at three o'clock in the afternoon and we'd go to the beach together.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     417593,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 422014,
+   "to": 429777,
+   "who": "guest",
+   "text": "And so in my head, I was thinking, if I slash my working hours by 50, 60 per cent, I'm going to slash my income.",
+   "role": "body",
+   "shots": [
+    [
+     422014,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 461620,
    "to": 466153,
    "who": "guest",
    "text": "I slashed my hours by about 60%. My income went down 10%.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     461620,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 1377163,
    "to": 1385689,
    "who": "guest",
    "text": "they say money can't buy you happiness but I found through my own experimentation, happiness can make you money.",
-   "role": "payoff"
+   "role": "payoff",
+   "shots": [
+    [
+     1377163,
+     "kaz"
+    ]
+   ]
   }
  ],
  "hook": {
   "kicker": "JEREMY'S BREAKTHROUGH",
-  "line": "A heart attack at 33 changed everything."
+  "lines": [
+   "THE SURGEON: CHANGE,",
+   "OR YOU'LL PROBABLY BE DEAD"
+  ],
+  "line": "The surgeon: change, or you'll probably be dead."
  },
  "label": {
   "name": "JEREMY BRITTON",
-  "role": "FINANCIAL ADVISOR SINCE 1992"
+  "role": "FINANCIAL ADVISOR SINCE 1992",
+  "v": 98993
  },
  "cards": [
   {
    "v": 100653,
    "big": "70 TO 80 HOURS A WEEK",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
-   "v": 112095,
+   "v": 112585,
    "big": "33",
    "small": "WHEN I HAD A HEART ATTACK",
-   "dur_s": 2.0
-  },
-  {
-   "v": 405463,
-   "big": "SIX HOURS A DAY",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
    "v": 461840,
    "big": "SLASHED MY HOURS BY ABOUT 60%",
-   "dur_s": 3.0,
-   "dur": 3.0,
-   "small": "MY INCOME WENT DOWN 10%"
+   "small": "MY INCOME WENT DOWN 10%",
+   "dur": 3.0
   }
  ],
  "notes": "",
@@ -168,27 +287,37 @@
    10
   ],
   [
-   402963,
+   398500,
    87238
   ],
   [
    459120,
-   108049
+   120238
   ],
   [
    1374663,
-   117582
+   129771
   ]
  ],
  "blen": [
   87228,
-  20811,
+  33000,
   9533,
   13526
  ],
  "source_duration": 3473942,
- "source_edit_clone": "6b08214d06658040ade31af3",
- "export_id": "6b0821b3fae1efd6f00473eb",
+ "source_edit_clone": "6b0d5761ee30d73c99e7be38",
+ "export_id": "6b0d584950a04745989f0be0",
  "export_status": "COMPLETED",
- "export_title": "BMP JEREMY BM01 source"
+ "export_title": "BMP JEREMY BM01 source",
+ "label_at_v": true,
+ "open_loop": [
+  "THE QUESTIONS HE'D ASK",
+  "IF HE STARTED AGAIN."
+ ],
+ "zac_label": {
+  "v": 85650,
+  "dur": 1.4,
+  "y": 960
+ }
 }

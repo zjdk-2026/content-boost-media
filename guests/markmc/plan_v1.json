@@ -1,0 +1,233 @@
+{
+ "guest": "markmc",
+ "edit": "6aff964a3a1ece1545f2017f",
+ "pieces": [
+  {
+   "from": 125168,
+   "to": 126833,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment?",
+   "role": "question"
+  },
+  {
+   "from": 140674,
+   "to": 143757,
+   "who": "guest",
+   "text": "in my early days, decades ago now, I took over a team",
+   "role": "body"
+  },
+  {
+   "from": 160561,
+   "to": 162383,
+   "who": "guest",
+   "text": "sixteen of the eighteen were fantastic.",
+   "role": "body"
+  },
+  {
+   "from": 173028,
+   "to": 181693,
+   "who": "guest",
+   "text": "Now let me tell you about two of them. One really didn't want to do much work at all and clearly wasn't doing much.",
+   "role": "body"
+  },
+  {
+   "from": 182723,
+   "to": 184435,
+   "who": "guest",
+   "text": "someone else decided and they told me",
+   "role": "body"
+  },
+  {
+   "from": 187267,
+   "to": 191209,
+   "who": "guest",
+   "text": "Mark, I don't have to follow the business plan. I do my own thing.",
+   "role": "body"
+  },
+  {
+   "from": 215336,
+   "to": 218019,
+   "who": "guest",
+   "text": "they were taking up a lot of my time and energy.",
+   "role": "body"
+  },
+  {
+   "from": 218218,
+   "to": 224464,
+   "who": "guest",
+   "text": "And here's the thing I don't think we realize. They take up your time and energy when you're away from work.",
+   "role": "body"
+  },
+  {
+   "from": 225003,
+   "to": 231509,
+   "who": "guest",
+   "text": "So there I was in the Blue Mountains west of Sydney for a wonderful weekend with my wife, it was her birthday,",
+   "role": "body"
+  },
+  {
+   "from": 237113,
+   "to": 241387,
+   "who": "guest",
+   "text": "and she said to me, Mark, if all you're doing is thinking about work.",
+   "role": "body"
+  },
+  {
+   "from": 242368,
+   "to": 243610,
+   "who": "guest",
+   "text": "We may as well go home.",
+   "role": "body"
+  },
+  {
+   "from": 246440,
+   "to": 248003,
+   "who": "guest",
+   "text": "everything flashed before my eyes.",
+   "role": "body"
+  },
+  {
+   "from": 249233,
+   "to": 250965,
+   "who": "guest",
+   "text": "my marriage is over.",
+   "role": "body"
+  },
+  {
+   "from": 252415,
+   "to": 255398,
+   "who": "guest",
+   "text": "But this was a wake up call that I wasn't even present.",
+   "role": "body"
+  },
+  {
+   "from": 257648,
+   "to": 259601,
+   "who": "guest",
+   "text": "I knew there I had to do something.",
+   "role": "body"
+  },
+  {
+   "from": 303160,
+   "to": 305812,
+   "who": "guest",
+   "text": "my breakthrough moment was writing a script.",
+   "role": "body"
+  },
+  {
+   "from": 309572,
+   "to": 312523,
+   "who": "guest",
+   "text": "These are the words you've got to say that come out your mouth.",
+   "role": "body"
+  },
+  {
+   "from": 333280,
+   "to": 336694,
+   "who": "guest",
+   "text": "a truly difficult person doesn't care how you feel.",
+   "role": "body"
+  },
+  {
+   "from": 336873,
+   "to": 339956,
+   "who": "guest",
+   "text": "So writing a script where I could actually state the facts,",
+   "role": "body"
+  },
+  {
+   "from": 357760,
+   "to": 361883,
+   "who": "guest",
+   "text": "if you say it well, what I call tactfully assertive, you will get results.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "MARK'S BREAKTHROUGH",
+  "line": "Difficult staff? I wrote a script."
+ },
+ "label": {
+  "name": "MARK McPHERSON",
+  "role": "TOUGH CONVERSATIONS TRAINER"
+ },
+ "cards": [
+  {
+   "v": 160561,
+   "big": "16 OF THE 18",
+   "small": "WERE FANTASTIC",
+   "dur_s": 2.0,
+   "t": 5.8
+  },
+  {
+   "v": 189828,
+   "big": "I DO MY OWN THING.",
+   "dur_s": 2.0
+  },
+  {
+   "v": 242368,
+   "big": "WE MAY AS WELL GO HOME.",
+   "dur_s": 2.0
+  },
+  {
+   "v": 304330,
+   "big": "WRITING A SCRIPT.",
+   "dur_s": 2.0
+  },
+  {
+   "v": 359741,
+   "big": "TACTFULLY ASSERTIVE",
+   "dur_s": 2.0
+  }
+ ],
+ "notes": " | Edge fixes: p4 to 184434->184435; p9 to 241386->241387",
+ "keep": [
+  [
+   122668,
+   193709
+  ],
+  [
+   212836,
+   262101
+  ],
+  [
+   300660,
+   315023
+  ],
+  [
+   330780,
+   364383
+  ]
+ ],
+ "name": "BMP_MCPHERSON_BM01_WroteAScript",
+ "final": {},
+ "blocks": [
+  [
+   122668,
+   10
+  ],
+  [
+   212836,
+   71051
+  ],
+  [
+   300660,
+   120316
+  ],
+  [
+   330780,
+   134679
+  ]
+ ],
+ "blen": [
+  71041,
+  49265,
+  14363,
+  33603
+ ],
+ "source_duration": 4293389,
+ "source_edit_clone": "6b0822025ac40158ff98e46b",
+ "export_id": "6b0822265ac40158ff98e49c",
+ "export_status": "COMPLETED",
+ "export_title": "BMP MARKMC BM01 source"
+}

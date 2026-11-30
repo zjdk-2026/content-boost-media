@@ -3,132 +3,324 @@
  "edit": "6aacd7369f01b2590f3b3189",
  "pieces": [
   {
+   "from": 224658,
+   "to": 226679,
+   "who": "guest",
+   "text": "And then I was a widow.",
+   "role": "cold",
+   "shots": [
+    [
+     224658,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
+   "from": 231983,
+   "to": 233784,
+   "who": "guest",
+   "text": "it feels like you lost a limb.",
+   "role": "cold",
+   "shots": [
+    [
+     231983,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
    "from": 117717,
    "to": 120024,
    "who": "zac",
    "text": "What has been your biggest breakthrough moment thus far?",
-   "role": "question"
+   "role": "question",
+   "shots": [
+    [
+     117717,
+     "zac"
+    ],
+    [
+     119060,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 215701,
    "to": 217973,
    "who": "guest",
    "text": "breakthrough moment was when my husband died.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     215701,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 218914,
    "to": 220214,
    "who": "guest",
    "text": "And I was a wife",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     218914,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 221104,
    "to": 223196,
    "who": "guest",
    "text": "we were married almost 20 years.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     221104,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 224658,
    "to": 226679,
    "who": "guest",
    "text": "And then I was a widow.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     224658,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 227179,
    "to": 228620,
    "who": "guest",
    "text": "We were together 25.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     227179,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 230061,
    "to": 233784,
    "who": "guest",
    "text": "And if you're with someone that long, it feels like you lost a limb.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     230061,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 235683,
+   "to": 240435,
+   "who": "guest",
+   "text": "And you don't actually realize the number of holes it leaves in your life.",
+   "role": "body",
+   "shots": [
+    [
+     235683,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 248508,
+   "to": 250839,
+   "who": "guest",
+   "text": "What do you do? How much do you make?",
+   "role": "body",
+   "shots": [
+    [
+     248508,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 252199,
+   "to": 257431,
+   "who": "guest",
+   "text": "Are you a wife or husband? Are you a business person, an entrepreneur?",
+   "role": "body",
+   "shots": [
+    [
+     252199,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 257431,
+   "to": 261383,
+   "who": "guest",
+   "text": "And these are the things we identify ourselves as.",
+   "role": "body",
+   "shots": [
+    [
+     257431,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 265772,
+   "to": 266898,
+   "who": "guest",
+   "text": "And someone dies.",
+   "role": "body",
+   "shots": [
+    [
+     265772,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 269794,
+   "to": 271212,
+   "who": "guest",
+   "text": "That all falls apart.",
+   "role": "body",
+   "shots": [
+    [
+     269794,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 286942,
    "to": 293746,
    "who": "guest",
    "text": "So I started calling myself Bad Widow because anyone grieving knows that people will give you lots of advice.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     286942,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 294787,
    "to": 296008,
    "who": "guest",
    "text": "And usually it's wrong.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     294787,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 296908,
    "to": 298389,
    "who": "guest",
    "text": "Unless they've been through this.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     296908,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 303490,
    "to": 306622,
    "who": "guest",
    "text": "Bad Widow came about as a stand.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     303490,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 307642,
    "to": 314826,
    "who": "guest",
    "text": "I am grieving. You are telling me how I should be grieving, how long I should be grieving, how I should be behaving,",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     307642,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 315807,
    "to": 317248,
    "who": "guest",
    "text": "and I'm going my own way.",
-   "role": "body"
+   "role": "body",
+   "shots": [
+    [
+     315807,
+     "kaz"
+    ]
+   ]
   },
   {
    "from": 318789,
    "to": 328934,
    "who": "guest",
    "text": "So Bad Widow wasn't because I was bad. Bad Widow was because I was not going to be dictated to by other people's ideas of how I should be grieving.",
-   "role": "payoff"
+   "role": "payoff",
+   "shots": [
+    [
+     318789,
+     "kaz"
+    ]
+   ]
   }
  ],
  "hook": {
   "kicker": "ALISON'S BREAKTHROUGH",
-  "line": "I refused to grieve their way."
+  "lines": [
+   "IT FEELS LIKE",
+   "YOU LOST A LIMB"
+  ],
+  "line": "It feels like you lost a limb."
  },
  "label": {
   "name": "ALISON PENA",
-  "role": "AUTHOR, THE BAD WIDOW GUIDE TO LIFE AFTER LOSS"
+  "role": "AUTHOR, THE BAD WIDOW GUIDE TO LIFE AFTER LOSS",
+  "v": 216001
  },
  "cards": [
   {
    "v": 221104,
    "big": "MARRIED ALMOST 20 YEARS",
-   "dur_s": 2.0
-  },
-  {
-   "v": 231983,
-   "big": "IT FEELS LIKE YOU LOST A LIMB.",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
    "v": 288263,
    "big": "BAD WIDOW",
-   "dur_s": 2.0
+   "dur": 2.0
   },
   {
-   "v": 316037,
-   "big": "I'M GOING MY OWN WAY.",
-   "dur_s": 2.0
+   "v": 310214,
+   "big": "HOW I SHOULD BE GRIEVING",
+   "dur": 2.0
   }
  ],
  "notes": "",
@@ -159,17 +351,27 @@
   ],
   [
    284442,
-   30400
+   66616
   ]
  ],
  "blen": [
   7307,
-  23083,
+  59299,
   46992
  ],
  "source_duration": 3758695,
- "source_edit_clone": "6b0821c8033588c0a7da9318",
- "export_id": "6b0821f281c3c72fbb845c71",
+ "source_edit_clone": "6b0d5856a4e7074aed2cc90a",
+ "export_id": "6b0d58ff017b48398ff0bef6",
  "export_status": "COMPLETED",
- "export_title": "BMP ALISON BM01 source"
+ "export_title": "BMP ALISON BM01 source",
+ "label_at_v": true,
+ "open_loop": [
+  "WHAT TO DO FOR",
+  "SOMEONE WHO'S GRIEVING."
+ ],
+ "zac_label": {
+  "v": 117800,
+  "dur": 1.3,
+  "y": 960
+ }
 }

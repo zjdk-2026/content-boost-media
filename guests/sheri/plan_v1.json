@@ -1,0 +1,238 @@
+{
+ "guest": "sheri",
+ "edit": "6aaf822bf8b5752816a859a4",
+ "pieces": [
+  {
+   "from": 154004,
+   "to": 156603,
+   "who": "guest",
+   "text": "my breakthrough moment it's not like a",
+   "role": "body"
+  },
+  {
+   "from": 157195,
+   "to": 162447,
+   "who": "guest",
+   "text": "marketing strategy or like a business tactic, it's more like a personal realization.",
+   "role": "body"
+  },
+  {
+   "from": 164628,
+   "to": 167649,
+   "who": "guest",
+   "text": "even after building successful businesses",
+   "role": "body"
+  },
+  {
+   "from": 168679,
+   "to": 170990,
+   "who": "guest",
+   "text": "and helping thousands of people",
+   "role": "body"
+  },
+  {
+   "from": 171530,
+   "to": 173891,
+   "who": "guest",
+   "text": "over the years, I realized I was still operating",
+   "role": "body"
+  },
+  {
+   "from": 174951,
+   "to": 176672,
+   "who": "guest",
+   "text": "from like survival mode.",
+   "role": "body"
+  },
+  {
+   "from": 188710,
+   "to": 193181,
+   "who": "guest",
+   "text": "in twenty twenty four my husband became very ill and eventually passed away.",
+   "role": "body"
+  },
+  {
+   "from": 194581,
+   "to": 198922,
+   "who": "guest",
+   "text": "And that period in my life forced me to really slow down",
+   "role": "body"
+  },
+  {
+   "from": 218016,
+   "to": 221537,
+   "who": "guest",
+   "text": "And I built this life that looked so great on paper.",
+   "role": "body"
+  },
+  {
+   "from": 223037,
+   "to": 226718,
+   "who": "guest",
+   "text": "but internally I realized that I'm absolutely exhausted",
+   "role": "body"
+  },
+  {
+   "from": 232630,
+   "to": 234359,
+   "who": "guest",
+   "text": "constantly operating from go mode.",
+   "role": "body"
+  },
+  {
+   "from": 237201,
+   "to": 239321,
+   "who": "guest",
+   "text": "a real breakthrough for me",
+   "role": "body"
+  },
+  {
+   "from": 260664,
+   "to": 262034,
+   "who": "guest",
+   "text": "deciding to sell my home,",
+   "role": "body"
+  },
+  {
+   "from": 262755,
+   "to": 264045,
+   "who": "guest",
+   "text": "simplifying my life,",
+   "role": "body"
+  },
+  {
+   "from": 265126,
+   "to": 268627,
+   "who": "guest",
+   "text": "stepping into a fully nomadic lifestyle.",
+   "role": "body"
+  },
+  {
+   "from": 281938,
+   "to": 285700,
+   "who": "guest",
+   "text": "I'm not a digital nomad, I am a digital slow mad.",
+   "role": "body"
+  },
+  {
+   "from": 305138,
+   "to": 307660,
+   "who": "guest",
+   "text": "ironically once I stopped building",
+   "role": "body"
+  },
+  {
+   "from": 308921,
+   "to": 311883,
+   "who": "guest",
+   "text": "from survival and started building",
+   "role": "body"
+  },
+  {
+   "from": 314185,
+   "to": 315926,
+   "who": "guest",
+   "text": "from a different point of view",
+   "role": "body"
+  },
+  {
+   "from": 320891,
+   "to": 324083,
+   "who": "guest",
+   "text": "that my businesses continue to flourish.",
+   "role": "body"
+  },
+  {
+   "from": 3491067,
+   "to": 3497705,
+   "who": "guest",
+   "text": "you are allowed to redesign your life, your business, you're allowed to redesign your priorities at any time",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "SHERI'S BREAKTHROUGH",
+  "line": "I stopped building from survival mode."
+ },
+ "label": {
+  "name": "SHERI BURKE",
+  "role": "FOUNDER & CEO, INTERNATIONAL PATIENT FACILITATORS"
+ },
+ "cards": [
+  {
+   "v": 175752,
+   "big": "SURVIVAL MODE",
+   "dur_s": 2.0
+  },
+  {
+   "v": 188860,
+   "big": "2024",
+   "dur_s": 2.0
+  },
+  {
+   "v": 233850,
+   "big": "GO MODE",
+   "dur_s": 2.0
+  },
+  {
+   "v": 284399,
+   "big": "DIGITAL SLOW MAD",
+   "dur_s": 2.0
+  },
+  {
+   "v": 3491067,
+   "big": "YOU ARE ALLOWED TO REDESIGN YOUR LIFE",
+   "dur_s": 2.4
+  }
+ ],
+ "notes": "Question = Zac's show-intro line 6623-8154 (reviewer fallback), audio over Sheri.",
+ "keep": [
+  [
+   4123,
+   10654
+  ],
+  [
+   151504,
+   241821
+  ],
+  [
+   258164,
+   326583
+  ],
+  [
+   3488567,
+   3500205
+  ]
+ ],
+ "name": "BMP_SHERI_BM01_SurvivalMode",
+ "final": {},
+ "blocks": [
+  [
+   4123,
+   10
+  ],
+  [
+   151504,
+   6541
+  ],
+  [
+   258164,
+   96858
+  ],
+  [
+   3488567,
+   165277
+  ]
+ ],
+ "blen": [
+  6531,
+  90317,
+  68419,
+  11638
+ ],
+ "source_duration": 3519876,
+ "source_edit_clone": "6b08223d81c3c72fbb845d1d",
+ "export_id": "6b08226306658040ade31dcb",
+ "export_status": "COMPLETED",
+ "export_title": "BMP SHERI BM01 source"
+}

@@ -1,0 +1,194 @@
+{
+ "guest": "jeremy",
+ "edit": "6a02d3c27360d2d9c351d437",
+ "pieces": [
+  {
+   "from": 83471,
+   "to": 86388,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment thus far?",
+   "role": "question"
+  },
+  {
+   "from": 98693,
+   "to": 104991,
+   "who": "guest",
+   "text": "I was financial planning, working 70 to 80 hours a week, usually 72 to 76 hours a week.",
+   "role": "body"
+  },
+  {
+   "from": 105632,
+   "to": 107353,
+   "who": "guest",
+   "text": "And I actually had a heart attack.",
+   "role": "body"
+  },
+  {
+   "from": 112095,
+   "to": 113725,
+   "who": "guest",
+   "text": "I was 33 when I had a heart attack.",
+   "role": "body"
+  },
+  {
+   "from": 114565,
+   "to": 120807,
+   "who": "guest",
+   "text": "But I'd been ignoring illness, I'd been ignoring the things where I was sort of working too hard, working long hours,",
+   "role": "body"
+  },
+  {
+   "from": 122227,
+   "to": 127569,
+   "who": "guest",
+   "text": "hearing the voices of complaint from my family and friends saying that I was never available.",
+   "role": "body"
+  },
+  {
+   "from": 128489,
+   "to": 130680,
+   "who": "guest",
+   "text": "But I just continued to chase the money.",
+   "role": "body"
+  },
+  {
+   "from": 132450,
+   "to": 140600,
+   "who": "guest",
+   "text": "And when you're lying down on an operating table about to undergo heart surgery and you go, yay me, I've got all the money",
+   "role": "body"
+  },
+  {
+   "from": 142322,
+   "to": 144724,
+   "who": "guest",
+   "text": "but I'd give it all up for good health.",
+   "role": "body"
+  },
+  {
+   "from": 145464,
+   "to": 153892,
+   "who": "guest",
+   "text": "And the surgeon who's about to do the surgery says, you need to change your lifestyle otherwise you'll be back here in 12 months time but you'll probably be dead.",
+   "role": "body"
+  },
+  {
+   "from": 161094,
+   "to": 165699,
+   "who": "guest",
+   "text": "I got young kids in primary school. I'd actually like to spend some time with them. I'd like to see them grow up.",
+   "role": "body"
+  },
+  {
+   "from": 405463,
+   "to": 408225,
+   "who": "guest",
+   "text": "I made up my mind I was only going to work six hours a day.",
+   "role": "body"
+  },
+  {
+   "from": 417593,
+   "to": 421274,
+   "who": "guest",
+   "text": "I'd pick up my kids at three o'clock in the afternoon and we'd go to the beach together.",
+   "role": "body"
+  },
+  {
+   "from": 461620,
+   "to": 466153,
+   "who": "guest",
+   "text": "I slashed my hours by about 60%. My income went down 10%.",
+   "role": "body"
+  },
+  {
+   "from": 1377163,
+   "to": 1385689,
+   "who": "guest",
+   "text": "they say money can't buy you happiness but I found through my own experimentation, happiness can make you money.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "JEREMY'S BREAKTHROUGH",
+  "line": "A heart attack at 33 changed everything."
+ },
+ "label": {
+  "name": "JEREMY BRITTON",
+  "role": "FINANCIAL ADVISOR SINCE 1992"
+ },
+ "cards": [
+  {
+   "v": 100653,
+   "big": "70 TO 80 HOURS A WEEK",
+   "dur_s": 2.0
+  },
+  {
+   "v": 112095,
+   "big": "33",
+   "small": "WHEN I HAD A HEART ATTACK",
+   "dur_s": 2.0
+  },
+  {
+   "v": 405463,
+   "big": "SIX HOURS A DAY",
+   "dur_s": 2.0
+  },
+  {
+   "v": 461840,
+   "big": "SLASHED MY HOURS BY ABOUT 60%",
+   "dur_s": 3.0,
+   "dur": 3.0,
+   "small": "MY INCOME WENT DOWN 10%"
+  }
+ ],
+ "notes": "",
+ "keep": [
+  [
+   80971,
+   168199
+  ],
+  [
+   402963,
+   423774
+  ],
+  [
+   459120,
+   468653
+  ],
+  [
+   1374663,
+   1388189
+  ]
+ ],
+ "name": "BMP_JEREMY_BM01_HeartAttack",
+ "final": {},
+ "blocks": [
+  [
+   80971,
+   10
+  ],
+  [
+   402963,
+   87238
+  ],
+  [
+   459120,
+   108049
+  ],
+  [
+   1374663,
+   117582
+  ]
+ ],
+ "blen": [
+  87228,
+  20811,
+  9533,
+  13526
+ ],
+ "source_duration": 3473942,
+ "source_edit_clone": "6b08214d06658040ade31af3",
+ "export_id": "6b0821b3fae1efd6f00473eb",
+ "export_status": "COMPLETED",
+ "export_title": "BMP JEREMY BM01 source"
+}

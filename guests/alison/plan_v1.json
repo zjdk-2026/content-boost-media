@@ -1,0 +1,175 @@
+{
+ "guest": "alison",
+ "edit": "6aacd7369f01b2590f3b3189",
+ "pieces": [
+  {
+   "from": 117717,
+   "to": 120024,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment thus far?",
+   "role": "question"
+  },
+  {
+   "from": 215701,
+   "to": 217973,
+   "who": "guest",
+   "text": "breakthrough moment was when my husband died.",
+   "role": "body"
+  },
+  {
+   "from": 218914,
+   "to": 220214,
+   "who": "guest",
+   "text": "And I was a wife",
+   "role": "body"
+  },
+  {
+   "from": 221104,
+   "to": 223196,
+   "who": "guest",
+   "text": "we were married almost 20 years.",
+   "role": "body"
+  },
+  {
+   "from": 224658,
+   "to": 226679,
+   "who": "guest",
+   "text": "And then I was a widow.",
+   "role": "body"
+  },
+  {
+   "from": 227179,
+   "to": 228620,
+   "who": "guest",
+   "text": "We were together 25.",
+   "role": "body"
+  },
+  {
+   "from": 230061,
+   "to": 233784,
+   "who": "guest",
+   "text": "And if you're with someone that long, it feels like you lost a limb.",
+   "role": "body"
+  },
+  {
+   "from": 286942,
+   "to": 293746,
+   "who": "guest",
+   "text": "So I started calling myself Bad Widow because anyone grieving knows that people will give you lots of advice.",
+   "role": "body"
+  },
+  {
+   "from": 294787,
+   "to": 296008,
+   "who": "guest",
+   "text": "And usually it's wrong.",
+   "role": "body"
+  },
+  {
+   "from": 296908,
+   "to": 298389,
+   "who": "guest",
+   "text": "Unless they've been through this.",
+   "role": "body"
+  },
+  {
+   "from": 303490,
+   "to": 306622,
+   "who": "guest",
+   "text": "Bad Widow came about as a stand.",
+   "role": "body"
+  },
+  {
+   "from": 307642,
+   "to": 314826,
+   "who": "guest",
+   "text": "I am grieving. You are telling me how I should be grieving, how long I should be grieving, how I should be behaving,",
+   "role": "body"
+  },
+  {
+   "from": 315807,
+   "to": 317248,
+   "who": "guest",
+   "text": "and I'm going my own way.",
+   "role": "body"
+  },
+  {
+   "from": 318789,
+   "to": 328934,
+   "who": "guest",
+   "text": "So Bad Widow wasn't because I was bad. Bad Widow was because I was not going to be dictated to by other people's ideas of how I should be grieving.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "ALISON'S BREAKTHROUGH",
+  "line": "I refused to grieve their way."
+ },
+ "label": {
+  "name": "ALISON PENA",
+  "role": "AUTHOR, THE BAD WIDOW GUIDE TO LIFE AFTER LOSS"
+ },
+ "cards": [
+  {
+   "v": 221104,
+   "big": "MARRIED ALMOST 20 YEARS",
+   "dur_s": 2.0
+  },
+  {
+   "v": 231983,
+   "big": "IT FEELS LIKE YOU LOST A LIMB.",
+   "dur_s": 2.0
+  },
+  {
+   "v": 288263,
+   "big": "BAD WIDOW",
+   "dur_s": 2.0
+  },
+  {
+   "v": 316037,
+   "big": "I'M GOING MY OWN WAY.",
+   "dur_s": 2.0
+  }
+ ],
+ "notes": "",
+ "keep": [
+  [
+   115217,
+   122524
+  ],
+  [
+   213201,
+   236284
+  ],
+  [
+   284442,
+   331434
+  ]
+ ],
+ "name": "BMP_ALISON_BM01_BadWidow",
+ "final": {},
+ "blocks": [
+  [
+   115217,
+   10
+  ],
+  [
+   213201,
+   7317
+  ],
+  [
+   284442,
+   30400
+  ]
+ ],
+ "blen": [
+  7307,
+  23083,
+  46992
+ ],
+ "source_duration": 3758695,
+ "source_edit_clone": "6b0821c8033588c0a7da9318",
+ "export_id": "6b0821f281c3c72fbb845c71",
+ "export_status": "COMPLETED",
+ "export_title": "BMP ALISON BM01 source"
+}
