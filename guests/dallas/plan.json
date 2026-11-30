@@ -1,0 +1,356 @@
+{
+ "guest": "dallas",
+ "edit": "6a478d1a562ba5c58772cc9e",
+ "pieces": [
+  {
+   "from": 249104,
+   "to": 256734,
+   "who": "guest",
+   "text": "I felt like I had this overwhelming rush come over me that I was losing time with my kids.",
+   "role": "cold",
+   "shots": [
+    [
+     249104,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
+   "from": 122577,
+   "to": 125834,
+   "who": "zac",
+   "text": "What has been the biggest breakthrough moment for you thus far?",
+   "role": "question",
+   "shots": [
+    [
+     122577,
+     "kaz"
+    ],
+    [
+     123380,
+     "zac"
+    ]
+   ]
+  },
+  {
+   "from": 209154,
+   "to": 211125,
+   "who": "guest",
+   "text": "There was a particular month,",
+   "role": "body",
+   "shots": [
+    [
+     209154,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 214445,
+   "to": 217697,
+   "who": "guest",
+   "text": "it seemed like nothing in my business was working.",
+   "role": "body",
+   "shots": [
+    [
+     214445,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 220273,
+   "to": 221799,
+   "who": "guest",
+   "text": "I had always been",
+   "role": "body",
+   "shots": [
+    [
+     220273,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 223398,
+   "to": 229021,
+   "who": "guest",
+   "text": "a hard worker, launching back to back to back to back different products, different programs,",
+   "role": "body",
+   "shots": [
+    [
+     223398,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 236450,
+   "to": 237352,
+   "who": "guest",
+   "text": "I had a system.",
+   "role": "body",
+   "shots": [
+    [
+     236450,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 238112,
+   "to": 240916,
+   "who": "guest",
+   "text": "In this particular time, my tech wasn't working.",
+   "role": "body",
+   "shots": [
+    [
+     238112,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 242747,
+   "to": 247143,
+   "who": "guest",
+   "text": "I was blocked off of Facebook. I couldn't post to any of my groups or pages.",
+   "role": "body",
+   "shots": [
+    [
+     242747,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 247426,
+   "to": 252330,
+   "who": "guest",
+   "text": "I felt like I had this overwhelming rush come over me that I was",
+   "role": "body",
+   "shots": [
+    [
+     247426,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 255163,
+   "to": 256734,
+   "who": "guest",
+   "text": "losing time with my kids.",
+   "role": "body",
+   "shots": [
+    [
+     255163,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 267407,
+   "to": 274520,
+   "who": "guest",
+   "text": "it wasn't so much that I was not physically present with my children because they were both toddlers when I was running these businesses.",
+   "role": "body",
+   "shots": [
+    [
+     267407,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 275579,
+   "to": 277281,
+   "who": "guest",
+   "text": "And it was more",
+   "role": "body",
+   "shots": [
+    [
+     275579,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 278440,
+   "to": 280262,
+   "who": "guest",
+   "text": "not physical but mental.",
+   "role": "body",
+   "shots": [
+    [
+     278440,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 280471,
+   "to": 281372,
+   "who": "guest",
+   "text": "I wasn't present.",
+   "role": "body",
+   "shots": [
+    [
+     280471,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 285425,
+   "to": 288338,
+   "who": "guest",
+   "text": "So I felt like I was being left behind and missing memories,",
+   "role": "body",
+   "shots": [
+    [
+     285425,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 319874,
+   "to": 324868,
+   "who": "guest",
+   "text": "why was I even rushing so much? Why did I always needed to be a high achiever every second?",
+   "role": "body",
+   "shots": [
+    [
+     319874,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 172263,
+   "to": 176487,
+   "who": "guest",
+   "text": "It's okay to pace myself instead of just running around like crazy.",
+   "role": "body",
+   "shots": [
+    [
+     172263,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 131508,
+   "to": 140735,
+   "who": "guest",
+   "text": "my biggest breakthrough moment is realizing that my timeline is my own, my journey is my own, it's not anyone else's.",
+   "role": "payoff",
+   "shots": [
+    [
+     131508,
+     "kaz"
+    ]
+   ]
+  }
+ ],
+ "hook": {
+  "kicker": "DALLAS'S BREAKTHROUGH",
+  "line": "I was losing time with my kids.",
+  "lines": [
+   "I WAS LOSING TIME",
+   "WITH MY KIDS"
+  ]
+ },
+ "label": {
+  "name": "DALLAS GORDON",
+  "role": "CEO, AUTHOR AND CONSULTANT",
+  "v": 209454
+ },
+ "cards": [
+  {
+   "v": 224999,
+   "big": "BACK TO BACK\nTO BACK TO BACK.",
+   "dur": 2.2
+  },
+  {
+   "v": 243238,
+   "big": "BLOCKED OFF FACEBOOK",
+   "dur": 2.2
+  },
+  {
+   "v": 172263,
+   "big": "IT'S OKAY TO PACE MYSELF.",
+   "dur": 2.5
+  }
+ ],
+ "notes": "- Listen checks: 217697>220273 (\"And\" removed), 229021>238112 (\"or the same programs... I had a system\" removed), 240916>242747 (\"I was being, I remember\" stumble removed), 252330>255163 (2.8 s pause), 256734>271788, 281372>283053 (repeat removed), 288338>317012, 319354>319874 (filler), 324868>172263 and 176487>131508 (moved lines; land each on a quiet frame).\n- Keep Zac's stumble \"breakthrough mo yeah\" out: question starts 122577.\n- Keep out: the FindAPodcast.io sponsor read (550213-597852) and Zac's \"five businesses sold\" claim; she gives no number, add none.\n- Captions: \"realising\" per Australian spelling rule if captions are not strictly verbatim; spoken words stay as said.",
+ "keep": [
+  [
+   120077,
+   143235
+  ],
+  [
+   169763,
+   178987
+  ],
+  [
+   206654,
+   290838
+  ],
+  [
+   314512,
+   327368
+  ]
+ ],
+ "name": "BMP_DALLAS_BM01_NothingWorked",
+ "final": {
+  "127152": 126960
+ },
+ "source_edit_clone": "6b08215adbddda75bb111130",
+ "export_title": "BMP DALLAS BM01 source",
+ "source_duration": 3195731,
+ "blen": [
+  23158,
+  9224,
+  84184,
+  12856
+ ],
+ "blocks": [
+  [
+   120077,
+   10
+  ],
+  [
+   169763,
+   23168
+  ],
+  [
+   206654,
+   32392
+  ],
+  [
+   314512,
+   116576
+  ]
+ ],
+ "export_id": "6b08239f5ac40158ff98e88a",
+ "export_status": "COMPLETED",
+ "open_loop": [
+  "THE QUESTION",
+  "SHE ASKS HERSELF."
+ ],
+ "zac_label": {
+  "v": 123380,
+  "dur": 2.0,
+  "y": 960
+ },
+ "blinks": [
+  [
+   4.66,
+   4.88,
+   4.58
+  ]
+ ],
+ "label_at_v": true
+}

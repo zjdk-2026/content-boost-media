@@ -1,0 +1,254 @@
+{
+ "guest": "james",
+ "edit": "6a92495dba09403354db9b01",
+ "pieces": [
+  {
+   "from": 262833,
+   "to": 265626,
+   "who": "guest",
+   "text": "If we're not aligned, what's the point?",
+   "role": "cold"
+  },
+  {
+   "from": 162815,
+   "to": 164807,
+   "who": "zac",
+   "text": "Let's start with your .. and go from there.",
+   "role": "question"
+  },
+  {
+   "from": 167845,
+   "to": 169366,
+   "who": "guest",
+   "text": "It was 2008.",
+   "role": "body"
+  },
+  {
+   "from": 172257,
+   "to": 175908,
+   "who": "guest",
+   "text": "myself and my business .. fitness centers in Sydney",
+   "role": "body"
+  },
+  {
+   "from": 205722,
+   "to": 209523,
+   "who": "guest",
+   "text": "the bigger goal was .. across the Eastern Seaboard.",
+   "role": "body"
+  },
+  {
+   "from": 219017,
+   "to": 224599,
+   "who": "guest",
+   "text": "I said, Cool, are .. we've got the systems.",
+   "role": "body"
+  },
+  {
+   "from": 224859,
+   "to": 227642,
+   "who": "guest",
+   "text": "He goes, You know what? No.",
+   "role": "body"
+  },
+  {
+   "from": 230284,
+   "to": 232562,
+   "who": "guest",
+   "text": "He goes, I'm pretty .. happy where I'm at.",
+   "role": "body"
+  },
+  {
+   "from": 241423,
+   "to": 242894,
+   "who": "guest",
+   "text": "And I said, and I want to grow.",
+   "role": "body"
+  },
+  {
+   "from": 244916,
+   "to": 247739,
+   "who": "guest",
+   "text": "And he said, Well, .. I bought you out?",
+   "role": "body"
+  },
+  {
+   "from": 251073,
+   "to": 252654,
+   "who": "guest",
+   "text": "And so within four hours,",
+   "role": "body"
+  },
+  {
+   "from": 255317,
+   "to": 257619,
+   "who": "guest",
+   "text": "we came up with .. was selling my share.",
+   "role": "body"
+  },
+  {
+   "from": 262173,
+   "to": 265626,
+   "who": "guest",
+   "text": "And I said to .. aligned, what's the point?",
+   "role": "body"
+  },
+  {
+   "from": 267888,
+   "to": 276095,
+   "who": "guest",
+   "text": "and we sold my .. like, who am I?",
+   "role": "body"
+  },
+  {
+   "from": 277176,
+   "to": 281590,
+   "who": "guest",
+   "text": "I'd been Mr. fitness .. for all these years.",
+   "role": "body"
+  },
+  {
+   "from": 282171,
+   "to": 286192,
+   "who": "guest",
+   "text": "And then it came .. all been taking away.",
+   "role": "body"
+  },
+  {
+   "from": 299158,
+   "to": 305540,
+   "who": "guest",
+   "text": "I had a beautiful .. I want to be.",
+   "role": "body"
+  },
+  {
+   "from": 337813,
+   "to": 340018,
+   "who": "guest",
+   "text": "And that's where I really stepped into",
+   "role": "body"
+  },
+  {
+   "from": 340419,
+   "to": 341281,
+   "who": "guest",
+   "text": "the coaching space.",
+   "role": "body"
+  },
+  {
+   "from": 1236192,
+   "to": 1237803,
+   "who": "guest",
+   "text": "I'm in the real estate space, mate.",
+   "role": "body"
+  },
+  {
+   "from": 1238163,
+   "to": 1242626,
+   "who": "guest",
+   "text": "I know who you .. us within our business?",
+   "role": "body"
+  },
+  {
+   "from": 1249521,
+   "to": 1252645,
+   "who": "guest",
+   "text": "still working with them .. almost 20 years later.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "JAMES'S BREAKTHROUGH",
+  "line": "If we're not aligned, what's the point?"
+ },
+ "label": {
+  "name": "JAMES SHORT",
+  "role": "HIGH PERFORMANCE & LEADERSHIP COACH"
+ },
+ "cards": [
+  {
+   "v": 168376,
+   "big": "2008",
+   "dur_s": 2.0
+  },
+  {
+   "v": 251503,
+   "big": "WITHIN FOUR HOURS",
+   "dur_s": 2.0
+  },
+  {
+   "v": 275474,
+   "big": "WHO AM I?",
+   "dur_s": 2.0
+  },
+  {
+   "v": 303839,
+   "big": "I CAN CREATE WHOEVER I WANT TO BE",
+   "dur_s": 2.0
+  },
+  {
+   "v": 1249521,
+   "big": "ALMOST 20 YEARS",
+   "dur_s": 3.1
+  }
+ ],
+ "notes": "Piece 6 extended to \"we've got the systems.\" (224599) to avoid the 0 ms tail at \"year?\". 0 ms / tight edges: piece 8 tail (\"I went\" follows), piece 12 head (24 ms after \"it\" stumble), piece 19 head (after \"to\" stumble), piece 20 tail (next \"I\" starts 1 ms before \"mate.\" ends), pieces 5, 9, 10 heads. Listen at each. Pieces 20-22 come from 1236-1252 s (gym mates in real estate); context is implied, check it reads. Grammar kept as spoken (\"it all been gone\", \"taking away\"). Partner, coach, mates unnamed. No sale figure. Optional cuts if long: piece 6 tail (to save 3.7 s, accept 0 ms tail) or pieces 20-21. | Blocks 10: several tight joins need an ear check; 71 s is long-ish for the cold open plus 22 pieces.",
+ "keep": [
+  [
+   160315,
+   178408
+  ],
+  [
+   203222,
+   308040
+  ],
+  [
+   335313,
+   343781
+  ],
+  [
+   1233692,
+   1255145
+  ]
+ ],
+ "source_edit_clone": "6b002d8d0b1ea4e148488807",
+ "export_title": "BMP JAMES BM01 source",
+ "source_duration": 3873712,
+ "blen": [
+  18093,
+  104818,
+  8468,
+  21453
+ ],
+ "blocks": [
+  [
+   160315,
+   10
+  ],
+  [
+   203222,
+   18103
+  ],
+  [
+   335313,
+   122921
+  ],
+  [
+   1233692,
+   131389
+  ]
+ ],
+ "export_id": "6b002e63fd330a4c57336d65",
+ "export_status": "COMPLETED",
+ "name": "BMP_JAMES_BM01_NotAligned",
+ "final": {
+  "42020": 41900,
+  "77814": 77380
+ },
+ "remove": [
+  [
+   77930,
+   78280
+  ]
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "guest": "alex",
+ "edit": "6ad489d0257274a0f938ab4f",
+ "pieces": [
+  {
+   "from": 163934,
+   "to": 165325,
+   "who": "zac",
+   "text": "Let's start with your breakthrough moment.",
+   "role": "question",
+   "shots": [
+    [
+     163934,
+     "hook_zac"
+    ]
+   ]
+  },
+  {
+   "from": 198688,
+   "to": 202290,
+   "who": "guest",
+   "text": "They get locked into .. that are absolutely ridiculous.",
+   "role": "body"
+  },
+  {
+   "from": 249113,
+   "to": 254598,
+   "who": "guest",
+   "text": "And I can't tell .. they're not actually thinking.",
+   "role": "body"
+  },
+  {
+   "from": 325760,
+   "to": 329062,
+   "who": "guest",
+   "text": "The budget for this campaign was very big.",
+   "role": "body"
+  },
+  {
+   "from": 355385,
+   "to": 357386,
+   "who": "guest",
+   "text": "And I got an email from our",
+   "role": "body"
+  },
+  {
+   "from": 358147,
+   "to": 361109,
+   "who": "guest",
+   "text": "CMO being like, you .. the agency that way.",
+   "role": "body"
+  },
+  {
+   "from": 361349,
+   "to": 379022,
+   "who": "guest",
+   "text": "And I was like, .. matters what you think.",
+   "role": "body"
+  },
+  {
+   "from": 383649,
+   "to": 385010,
+   "who": "guest",
+   "text": "The campaign did not work.",
+   "role": "body"
+  },
+  {
+   "from": 389033,
+   "to": 391474,
+   "who": "guest",
+   "text": "It was a gigantic .. a lot of money.",
+   "role": "body"
+  },
+  {
+   "from": 391815,
+   "to": 392975,
+   "who": "guest",
+   "text": "And it was in that moment,",
+   "role": "body"
+  },
+  {
+   "from": 402542,
+   "to": 403963,
+   "who": "guest",
+   "text": "this isn't what I want to be doing.",
+   "role": "body"
+  },
+  {
+   "from": 262521,
+   "to": 270024,
+   "who": "guest",
+   "text": "And so that's why .. treating people like people.",
+   "role": "body"
+  },
+  {
+   "from": 292291,
+   "to": 297517,
+   "who": "guest",
+   "text": "Shockingly, that when you .. Who would have thought?",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "ALEX'S BREAKTHROUGH",
+  "line": "It doesn't matter what I think."
+ },
+ "label": {
+  "name": "ALEX SHEBAR",
+  "role": "FOUNDER, NYC SOCIAL CLUB"
+ },
+ "cards": [
+  {
+   "v": 251325,
+   "big": "THROW MONEY INTO A PIT",
+   "dur_s": 2.0
+  },
+  {
+   "v": 372427,
+   "big": "IT DOESN'T MATTER WHAT I THINK",
+   "dur_s": 2.0
+  },
+  {
+   "v": 389033,
+   "big": "A GIGANTIC WASTE OF A LOT OF MONEY",
+   "dur_s": 2.4
+  },
+  {
+   "v": 293361,
+   "big": "TREAT PEOPLE LIKE PEOPLE",
+   "dur_s": 2.0
+  },
+  {
+   "t": 4.95,
+   "dur": 2.25,
+   "big": "HOW MANY TIMES\nI SAW BRANDS"
+  },
+  {
+   "t": 36.9,
+   "dur": 2.0,
+   "big": "THE CAMPAIGN\nDID NOT WORK"
+  }
+ ],
+ "notes": "Zac check: no \"yeah/mm\" inside any kept span (all spans word-read). Only Zac words are piece 1 (mixed track: Zac audio over Alex, his mouth closed). 0 ms tails: piece 1 (\"What\" follows), 2 and 10 (into filler), 13 (into filler, then \"my gosh\" which may be Zac). Piece 11 gap 40 ms. Listen and trim 20-30 ms or 2-frame fade. Brand and CMO never named (she stays \"she\"). \"a million dollars\" not used. Dropped stumbles: \"our our\", \"camp not of course\", \"it didn't it didn't\", \"this isn't this isn't\", \"arguing with this person ... Then I was like\" (meaning kept). Optional +1.6 s: \"It's worked really well for us.\" 290250-291811 (0 ms lead-in, listen first). | Blocks 10: single mixed track (gaze and talk-over checks by eye), several 0 ms joins need an ear check, no hard result number.",
+ "keep": [
+  [
+   161434,
+   167825
+  ],
+  [
+   196188,
+   204790
+  ],
+  [
+   246613,
+   272524
+  ],
+  [
+   289791,
+   300017
+  ],
+  [
+   323260,
+   331562
+  ],
+  [
+   352885,
+   406463
+  ]
+ ],
+ "source_edit_clone": "6b002d8ec79ca722b65be87c",
+ "export_title": "BMP ALEX BM01 source",
+ "source_duration": 3628083,
+ "blen": [
+  6391,
+  8602,
+  25911,
+  10226,
+  8302,
+  53578
+ ],
+ "blocks": [
+  [
+   161434,
+   10
+  ],
+  [
+   196188,
+   6401
+  ],
+  [
+   246613,
+   15003
+  ],
+  [
+   289791,
+   40914
+  ],
+  [
+   323260,
+   51140
+  ],
+  [
+   352885,
+   59442
+  ]
+ ],
+ "export_id": "6b002e7cc79ca722b65bec0a",
+ "export_status": "COMPLETED",
+ "name": "BMP_ALEX_BM01_DoesntMatter",
+ "freeze": [
+  {
+   "t0": 0.0,
+   "t1": 0.58,
+   "src": 3.4
+  },
+  {
+   "t0": 1.2,
+   "t1": 1.311,
+   "src": 3.4
+  }
+ ],
+ "final": {
+  "63903": 63870
+ },
+ "fixed": {
+  "alex": [
+   973,
+   481,
+   499
+  ],
+  "split": [
+   494,
+   533,
+   512
+  ],
+  "split_minx": 165
+ }
+}

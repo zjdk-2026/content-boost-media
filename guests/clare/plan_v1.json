@@ -1,0 +1,146 @@
+{
+ "guest": "clare",
+ "edit": "6a9f7159bebae1e7c9cb8226",
+ "pieces": [
+  {
+   "from": 98634,
+   "to": 100896,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment? Let's start there.",
+   "role": "question"
+  },
+  {
+   "from": 101846,
+   "to": 105278,
+   "who": "guest",
+   "text": "Well, my big breakthrough moment actually happened",
+   "role": "body"
+  },
+  {
+   "from": 106068,
+   "to": 107319,
+   "who": "guest",
+   "text": "when I was at university.",
+   "role": "body"
+  },
+  {
+   "from": 109200,
+   "to": 125748,
+   "who": "guest",
+   "text": "I was a straight A student at school. I was a bit of a dork. And when I went to uni, I was studying accounting. And I thought, this is amazing. I'm so smart. And I failed introduction to accounting. Now I was doing an accounting degree.",
+   "role": "body"
+  },
+  {
+   "from": 131115,
+   "to": 133757,
+   "who": "guest",
+   "text": "Bit of an all-time low moment for me.",
+   "role": "body"
+  },
+  {
+   "from": 145267,
+   "to": 153753,
+   "who": "guest",
+   "text": "the careers counselor at university said to me, You're obviously no good at accounting. You need to pick a different path for your life.",
+   "role": "body"
+  },
+  {
+   "from": 158898,
+   "to": 160539,
+   "who": "guest",
+   "text": "When someone says you can't do it.",
+   "role": "body"
+  },
+  {
+   "from": 160949,
+   "to": 171328,
+   "who": "guest",
+   "text": "I was like, well, I'm going to show you. So I decided that I wasn't going to pull out of accounting. And I've now built a whole career and business all around teaching people about money.",
+   "role": "body"
+  },
+  {
+   "from": 185600,
+   "to": 188883,
+   "who": "guest",
+   "text": "you just keep on going. You don't give up.",
+   "role": "body"
+  },
+  {
+   "from": 330413,
+   "to": 332600,
+   "who": "guest",
+   "text": "I think it's a speed bump, not a stop.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "CLARE'S BREAKTHROUGH",
+  "line": "I failed accounting. Now I teach money."
+ },
+ "label": {
+  "name": "CLARE WOOD",
+  "role": "CPA AND BUSINESS STRATEGIST"
+ },
+ "cards": [
+  {
+   "v": 109580,
+   "big": "STRAIGHT A STUDENT",
+   "dur_s": 2.0,
+   "dur": 2.0
+  },
+  {
+   "v": 121676,
+   "big": "FAILED INTRODUCTION TO ACCOUNTING",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 147528,
+   "big": "YOU'RE OBVIOUSLY NO GOOD AT ACCOUNTING.",
+   "small": "CAREERS COUNSELLOR",
+   "dur_s": 3.0,
+   "dur": 3.0
+  },
+  {
+   "v": 330884,
+   "big": "A SPEED BUMP, NOT A STOP.",
+   "dur_s": 2.5,
+   "dur": 2.3,
+   "t": 49.6
+  }
+ ],
+ "notes": "- Listen checks: 105278>106068 (filler), 107319>109200, 125748>131115, 133757>145267 (big jump; she says \"And\" inside an unaligned span at 144.3 s, start on \"the careers\"), 160539>160949, 171328>185600, 188883>330413.\n- Name: transcript and Zac say \"Claire\"; every on-screen text reads Clare Wood. Card label uses Australian \"COUNSELLOR\"; burned captions follow the house caption spelling rule.\n- Zac on screen only for the 2.3 s question; play it as audio over Clare unless frames are checked clean.\n- No number given in her result; do not add the \"20 years\" from Zac's intro to any card.",
+ "keep": [
+  [
+   96134,
+   191383
+  ],
+  [
+   327913,
+   334535
+  ]
+ ],
+ "name": "BMP_CLARE_BM01_FailedAccounting",
+ "final": {
+  "99451": 99980
+ },
+ "source_edit_clone": "6b08215893b021b7ce7f176a",
+ "export_title": "BMP CLARE BM01 source",
+ "source_duration": 2851061,
+ "blen": [
+  95249,
+  6622
+ ],
+ "blocks": [
+  [
+   96134,
+   10
+  ],
+  [
+   327913,
+   95259
+  ]
+ ],
+ "export_id": "6b082215033588c0a7da9430",
+ "export_status": "COMPLETED"
+}

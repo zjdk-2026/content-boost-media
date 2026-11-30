@@ -1,0 +1,288 @@
+{
+ "guest": "christi",
+ "edit": "6aa7ce96accdfb715589d15d",
+ "pieces": [
+  {
+   "from": 179480,
+   "to": 181875,
+   "who": "zac",
+   "text": "We'll start with your breakthrough moment and go from there.",
+   "role": "question"
+  },
+  {
+   "from": 201708,
+   "to": 215343,
+   "who": "guest",
+   "text": "I came from a highly abusive, spiritually coercive growing up environment, and I was trained pretty systematically to believe that I was evil and bad.",
+   "role": "body"
+  },
+  {
+   "from": 285724,
+   "to": 288806,
+   "who": "guest",
+   "text": "And I just had this voice in the back of my head telling me, like,",
+   "role": "body"
+  },
+  {
+   "from": 290687,
+   "to": 291968,
+   "who": "guest",
+   "text": "you can't be a coach.",
+   "role": "body"
+  },
+  {
+   "from": 292916,
+   "to": 295618,
+   "who": "guest",
+   "text": "You're not good enough. Who do you think you are?",
+   "role": "body"
+  },
+  {
+   "from": 402130,
+   "to": 404762,
+   "who": "guest",
+   "text": "And she said, I'm only going to ask you three questions.",
+   "role": "body"
+  },
+  {
+   "from": 414021,
+   "to": 424020,
+   "who": "guest",
+   "text": "Okay, round one, what do you want? Round two, what's keeping you from that? And round three, what are you gonna do next?",
+   "role": "body"
+  },
+  {
+   "from": 465456,
+   "to": 469068,
+   "who": "guest",
+   "text": "I said, Well, I'm such a basket case,",
+   "role": "body"
+  },
+  {
+   "from": 469378,
+   "to": 470868,
+   "who": "guest",
+   "text": "I'm nobody's guru.",
+   "role": "body"
+  },
+  {
+   "from": 479542,
+   "to": 481703,
+   "who": "guest",
+   "text": "And as I spoke, I was like,",
+   "role": "body"
+  },
+  {
+   "from": 482903,
+   "to": 484904,
+   "who": "guest",
+   "text": "That's a horrible way to make a decision.",
+   "role": "body"
+  },
+  {
+   "from": 485910,
+   "to": 488622,
+   "who": "guest",
+   "text": "who even talks to themselves like that?",
+   "role": "body"
+  },
+  {
+   "from": 519331,
+   "to": 523102,
+   "who": "guest",
+   "text": "You're not worth wasting five thousand dollars on.",
+   "role": "body"
+  },
+  {
+   "from": 536015,
+   "to": 540447,
+   "who": "guest",
+   "text": "I almost jumped up from my seat and went and bought the course.",
+   "role": "body"
+  },
+  {
+   "from": 625384,
+   "to": 626664,
+   "who": "guest",
+   "text": "my first client",
+   "role": "body"
+  },
+  {
+   "from": 628948,
+   "to": 629548,
+   "who": "guest",
+   "text": "came in",
+   "role": "body"
+  },
+  {
+   "from": 652908,
+   "to": 657944,
+   "who": "guest",
+   "text": "And he had such a huge breakthrough and changed his life and went from",
+   "role": "body"
+  },
+  {
+   "from": 658844,
+   "to": 660224,
+   "who": "guest",
+   "text": "almost getting fired",
+   "role": "body"
+  },
+  {
+   "from": 663945,
+   "to": 674568,
+   "who": "guest",
+   "text": "as a team lead for four people. And he got this huge promotion where he was a regional lead of 400 people just because his whole worldview changed.",
+   "role": "body"
+  },
+  {
+   "from": 688797,
+   "to": 693099,
+   "who": "guest",
+   "text": "And I started to realize love is gonna do its work.",
+   "role": "payoff"
+  },
+  {
+   "from": 694020,
+   "to": 695801,
+   "who": "guest",
+   "text": "You don't have to be perfect.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "CHRISTI'S BREAKTHROUGH",
+  "line": "Three questions that made me a coach."
+ },
+ "label": {
+  "name": "CHRISTI BYERLY",
+  "role": "MASTER CERTIFIED COACH"
+ },
+ "cards": [
+  {
+   "v": 414021,
+   "big": "WHAT DO YOU WANT?",
+   "small": "ROUND ONE",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 417874,
+   "big": "WHAT'S KEEPING YOU FROM THAT?",
+   "small": "ROUND TWO",
+   "dur_s": 3.0,
+   "dur": 3.7,
+   "t": 27.62
+  },
+  {
+   "v": 422058,
+   "big": "WHAT ARE YOU GONNA DO NEXT?",
+   "small": "ROUND THREE",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 521302,
+   "big": "$5,000",
+   "small": "NOT WORTH WASTING",
+   "dur_s": 2.2,
+   "dur": 2.2
+  },
+  {
+   "v": 664000,
+   "big": "TEAM LEAD FOR FOUR PEOPLE",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 668500,
+   "big": "REGIONAL LEAD OF 400 PEOPLE",
+   "dur_s": 3.0,
+   "dur": 3.0
+  },
+  {
+   "v": 694020,
+   "big": "YOU DON'T HAVE TO BE PERFECT.",
+   "dur_s": 2.5,
+   "dur": 2.2,
+   "t": 76.2
+  }
+ ],
+ "notes": "- Listen checks: 288806>290687 (filler and repeat removed), 291968>292916, 469068>469378 (\"I don't\" removed), 481703>482903, 484904>485910 (\"Who and\" removed), 626664>628948 (2.3 s pause), 657944>658844, 660224>663945 (\"Sorry, as a team lead\" removed).\n- Spelling: transcript says \"Christy by Early\"; every on-screen text reads Christi Byerly. Cards use Australian spelling; spoken words stay as said.\n- Zac on screen only for the 2.4 s question; play it as audio over Christi unless frames are checked clean.\n- Kept out: \"crap\" (546-548 s), mother abuse (Candidate 2), panic attacks (Candidate 3).",
+ "keep": [
+  [
+   176980,
+   217843
+  ],
+  [
+   283224,
+   298118
+  ],
+  [
+   399630,
+   426520
+  ],
+  [
+   462956,
+   491122
+  ],
+  [
+   516831,
+   542947
+  ],
+  [
+   622884,
+   632048
+  ],
+  [
+   650408,
+   698301
+  ]
+ ],
+ "name": "BMP_CHRISTI_BM01_ThreeQuestions",
+ "final": {},
+ "source_edit_clone": "6b082157dbddda75bb11111e",
+ "export_title": "BMP CHRISTI BM01 source",
+ "source_duration": 4317006,
+ "blen": [
+  40863,
+  14894,
+  26890,
+  28166,
+  26116,
+  9164,
+  47893
+ ],
+ "blocks": [
+  [
+   176980,
+   10
+  ],
+  [
+   283224,
+   40873
+  ],
+  [
+   399630,
+   55767
+  ],
+  [
+   462956,
+   82657
+  ],
+  [
+   516831,
+   110823
+  ],
+  [
+   622884,
+   136939
+  ],
+  [
+   650408,
+   146103
+  ]
+ ],
+ "export_id": "6b082215033588c0a7da942c",
+ "export_status": "COMPLETED"
+}

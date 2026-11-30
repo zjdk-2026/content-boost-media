@@ -1,0 +1,242 @@
+{
+ "guest": "mark",
+ "edit": "6ad36ef6d6d6f86f0f00c93b",
+ "pieces": [
+  {
+   "from": 298407,
+   "to": 303961,
+   "who": "guest",
+   "text": "in this case a perfume factory, and in less than one hour, double my money.",
+   "role": "cold",
+   "shots": [
+    [
+     298407,
+     "hook_kaz"
+    ]
+   ]
+  },
+  {
+   "from": 80869,
+   "to": 84673,
+   "who": "zac",
+   "text": "What has been the biggest breakthrough moment in your career thus far?",
+   "role": "question",
+   "shots": [
+    [
+     80869,
+     "zac"
+    ]
+   ]
+  },
+  {
+   "from": 186914,
+   "to": 194295,
+   "who": "guest",
+   "text": "In those days I was making something like \u00a350 a week as this travel courier, but in proper sun at least in the south of France",
+   "role": "body",
+   "shots": [
+    [
+     186914,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 196534,
+   "to": 198535,
+   "who": "guest",
+   "text": "we could live on that and we got our tent to live in",
+   "role": "body",
+   "shots": [
+    [
+     196534,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 202313,
+   "to": 208955,
+   "who": "guest",
+   "text": "But we used to run trips with the holiday company to a place called Fragonard, which was a perfume factory,",
+   "role": "body",
+   "shots": [
+    [
+     202313,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 257525,
+   "to": 261978,
+   "who": "guest",
+   "text": "busloads of young couples and young people and we'd do the pitch as the couriers",
+   "role": "body",
+   "shots": [
+    [
+     257525,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 274964,
+   "to": 279017,
+   "who": "guest",
+   "text": "I got paid 50 quid a lot of times for that, for my share of it.",
+   "role": "body",
+   "shots": [
+    [
+     274964,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 286981,
+   "to": 291339,
+   "who": "guest",
+   "text": "So I can work all week and long hours in the job that we were doing,",
+   "role": "body",
+   "shots": [
+    [
+     286981,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 295786,
+   "to": 303961,
+   "who": "guest",
+   "text": "Or I could take a hungry crowd to this, in this case a perfume factory, and in less than one hour, double my money.",
+   "role": "body",
+   "shots": [
+    [
+     295786,
+     "kaz"
+    ]
+   ]
+  },
+  {
+   "from": 319681,
+   "to": 320683,
+   "who": "guest",
+   "text": "That's leverage.",
+   "role": "payoff",
+   "shots": [
+    [
+     319681,
+     "kaz"
+    ]
+   ]
+  }
+ ],
+ "hook": {
+  "kicker": "MARK'S BREAKTHROUGH",
+  "line": "\u00a350 a week. One hour. Double my money.",
+  "lines": [
+   "\u00a350 A WEEK. ONE HOUR.",
+   "DOUBLE MY MONEY"
+  ]
+ },
+ "label": {
+  "name": "MARK LAYDER",
+  "role": "CEO COACH AND BUSINESS STRATEGIST",
+  "v": 187214
+ },
+ "cards": [
+  {
+   "v": 189374,
+   "big": "\u00a350 A WEEK",
+   "dur": 2.2
+  },
+  {
+   "v": 208114,
+   "big": "A PERFUME FACTORY",
+   "dur": 2.0
+  },
+  {
+   "v": 275734,
+   "big": "50 QUID",
+   "small": "MY SHARE",
+   "dur": 2.0
+  }
+ ],
+ "notes": "- Listen checks: 179863>181402 (\"and in those days and\" removed), 185043>186914 (\"And I was so...\" stumble removed), 194295>202313 (tent and food aside removed), 210875>257525 (Joy and knock-off story removed), 261978>274964 (league table removed), 279017>286981 (\"So the breakthrough in your terms ... headliner for\" removed), 291339>295786 (sun aside removed), 303961>319681 (leverage pronunciation aside removed). Mark runs sentences together, so every join needs a listen check.\n- Speaker tracks: only marklayder-rpaw5wglh and Zac are in the transcript; confirm the layout shows Mark's real camera tile.\n- Zac says \"Mark Lader\" in the intro; never use it. Zac on screen only for the 3.8 s question; play it as audio over Mark unless frames are checked clean.\n- Emotion is the weakest score; carry energy with the \u00a350 > one hour > double cards and a beat of silence before \"That's leverage.\"",
+ "keep": [
+  [
+   78369,
+   87173
+  ],
+  [
+   172402,
+   213375
+  ],
+  [
+   255025,
+   323183
+  ]
+ ],
+ "name": "BMP_LAYDER_BM01_DoubleMyMoney",
+ "final": {
+  "319681": 320683,
+  "35157": 35000,
+  "45427": 45200,
+  "86311": 86130
+ },
+ "source_edit_clone": "6b08215a5ac40158ff98e2b9",
+ "export_title": "BMP LAYDER BM01 source",
+ "source_duration": 3961292,
+ "blen": [
+  8804,
+  40973,
+  68158
+ ],
+ "blocks": [
+  [
+   78369,
+   10
+  ],
+  [
+   172402,
+   8814
+  ],
+  [
+   255025,
+   49787
+  ]
+ ],
+ "export_id": "6b082217033588c0a7da9438",
+ "export_status": "COMPLETED",
+ "open_loop": [
+  "WHAT A SALES DIRECTOR",
+  "TOLD HIM ABOUT SUPERMARKETS."
+ ],
+ "zac_label": {
+  "v": 81100,
+  "dur": 2.0,
+  "y": 960
+ },
+ "blinks": [
+  [
+   3.66,
+   3.93,
+   3.58
+  ],
+  [
+   5.07,
+   5.3,
+   4.98
+  ]
+ ],
+ "label_at_v": true,
+ "wb": {
+  "kaz": [
+   0.9,
+   0.98,
+   1.12
+  ]
+ }
+}

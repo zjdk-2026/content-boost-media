@@ -1,0 +1,194 @@
+{
+ "guest": "dallas",
+ "edit": "6a478d1a562ba5c58772cc9e",
+ "pieces": [
+  {
+   "from": 122577,
+   "to": 125834,
+   "who": "zac",
+   "text": "What has been the biggest breakthrough moment for you thus far?",
+   "role": "question"
+  },
+  {
+   "from": 209154,
+   "to": 217697,
+   "who": "guest",
+   "text": "There was a particular month, I don't remember what year it was, but that particular month it seemed like nothing in my business was working.",
+   "role": "body"
+  },
+  {
+   "from": 220273,
+   "to": 229021,
+   "who": "guest",
+   "text": "I had always been like a hard worker, launching back to back to back to back different products, different programs,",
+   "role": "body"
+  },
+  {
+   "from": 238112,
+   "to": 240916,
+   "who": "guest",
+   "text": "In this particular time, my tech wasn't working.",
+   "role": "body"
+  },
+  {
+   "from": 242747,
+   "to": 247143,
+   "who": "guest",
+   "text": "I was blocked off of Facebook. I couldn't post to any of my groups or pages.",
+   "role": "body"
+  },
+  {
+   "from": 247426,
+   "to": 252330,
+   "who": "guest",
+   "text": "I felt like I had this overwhelming rush come over me that I was",
+   "role": "body"
+  },
+  {
+   "from": 255163,
+   "to": 256734,
+   "who": "guest",
+   "text": "losing time with my kids.",
+   "role": "body"
+  },
+  {
+   "from": 271788,
+   "to": 274520,
+   "who": "guest",
+   "text": "they were both toddlers when I was running these businesses.",
+   "role": "body"
+  },
+  {
+   "from": 280471,
+   "to": 281372,
+   "who": "guest",
+   "text": "I wasn't present.",
+   "role": "body"
+  },
+  {
+   "from": 283053,
+   "to": 288338,
+   "who": "guest",
+   "text": "I wasn't fully present with my family a lot of times. So I felt like I was being left behind and missing memories,",
+   "role": "body"
+  },
+  {
+   "from": 317012,
+   "to": 319354,
+   "who": "guest",
+   "text": "What moments was I missing out on?",
+   "role": "body"
+  },
+  {
+   "from": 319874,
+   "to": 324868,
+   "who": "guest",
+   "text": "why was I even rushing so much? Why did I always needed to be a high achiever every second?",
+   "role": "body"
+  },
+  {
+   "from": 172263,
+   "to": 176487,
+   "who": "guest",
+   "text": "It's okay to pace myself instead of just running around like crazy.",
+   "role": "body"
+  },
+  {
+   "from": 131508,
+   "to": 140735,
+   "who": "guest",
+   "text": "my biggest breakthrough moment is realizing that my timeline is my own, my journey is my own, it's not anyone else's.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "DALLAS'S BREAKTHROUGH",
+  "line": "The month nothing in my business worked."
+ },
+ "label": {
+  "name": "DALLAS GORDON",
+  "role": "CEO, AUTHOR AND CONSULTANT"
+ },
+ "cards": [
+  {
+   "v": 224999,
+   "big": "BACK TO BACK TO BACK",
+   "dur_s": 2.0,
+   "dur": 2.0
+  },
+  {
+   "v": 243238,
+   "big": "BLOCKED OFF FACEBOOK",
+   "dur_s": 2.2,
+   "dur": 2.2
+  },
+  {
+   "v": 280471,
+   "big": "I WASN'T PRESENT.",
+   "dur_s": 2.0,
+   "dur": 2.0
+  },
+  {
+   "v": 172263,
+   "big": "IT'S OKAY TO PACE MYSELF.",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 136281,
+   "big": "MY TIMELINE IS MY OWN.",
+   "dur_s": 2.5,
+   "dur": 2.5
+  }
+ ],
+ "notes": "- Listen checks: 217697>220273 (\"And\" removed), 229021>238112 (\"or the same programs... I had a system\" removed), 240916>242747 (\"I was being, I remember\" stumble removed), 252330>255163 (2.8 s pause), 256734>271788, 281372>283053 (repeat removed), 288338>317012, 319354>319874 (filler), 324868>172263 and 176487>131508 (moved lines; land each on a quiet frame).\n- Keep Zac's stumble \"breakthrough mo yeah\" out: question starts 122577.\n- Keep out: the FindAPodcast.io sponsor read (550213-597852) and Zac's \"five businesses sold\" claim; she gives no number, add none.\n- Captions: \"realising\" per Australian spelling rule if captions are not strictly verbatim; spoken words stay as said.",
+ "keep": [
+  [
+   120077,
+   143235
+  ],
+  [
+   169763,
+   178987
+  ],
+  [
+   206654,
+   290838
+  ],
+  [
+   314512,
+   327368
+  ]
+ ],
+ "name": "BMP_DALLAS_BM01_NothingWorked",
+ "final": {},
+ "source_edit_clone": "6b08215adbddda75bb111130",
+ "export_title": "BMP DALLAS BM01 source",
+ "source_duration": 3195731,
+ "blen": [
+  23158,
+  9224,
+  84184,
+  12856
+ ],
+ "blocks": [
+  [
+   120077,
+   10
+  ],
+  [
+   169763,
+   23168
+  ],
+  [
+   206654,
+   32392
+  ],
+  [
+   314512,
+   116576
+  ]
+ ],
+ "export_id": "6b08239f5ac40158ff98e88a",
+ "export_status": "COMPLETED"
+}

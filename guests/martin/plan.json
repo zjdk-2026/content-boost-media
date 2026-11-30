@@ -1,0 +1,219 @@
+{
+ "guest": "martin",
+ "edit": "6a82d65a670e04336b4badd8",
+ "pieces": [
+  {
+   "from": 129647,
+   "to": 132500,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment in business thus far?",
+   "role": "question"
+  },
+  {
+   "from": 148679,
+   "to": 150711,
+   "who": "guest",
+   "text": "I would say my breakthrough moment was",
+   "role": "body"
+  },
+  {
+   "from": 151171,
+   "to": 152642,
+   "who": "guest",
+   "text": "around 10 years ago,",
+   "role": "body"
+  },
+  {
+   "from": 156265,
+   "to": 159157,
+   "who": "guest",
+   "text": "with a bottle of whiskey inside me.",
+   "role": "body"
+  },
+  {
+   "from": 161784,
+   "to": 163094,
+   "who": "guest",
+   "text": "and a great deal of misery",
+   "role": "body"
+  },
+  {
+   "from": 171270,
+   "to": 172531,
+   "who": "guest",
+   "text": "and I came",
+   "role": "body"
+  },
+  {
+   "from": 173711,
+   "to": 176953,
+   "who": "guest",
+   "text": "immensely close to ending my life.",
+   "role": "body"
+  },
+  {
+   "from": 236079,
+   "to": 239072,
+   "who": "guest",
+   "text": "I'd love to tell you it was my own resolve or some sort of",
+   "role": "body"
+  },
+  {
+   "from": 240103,
+   "to": 242746,
+   "who": "guest",
+   "text": "a spiritual epiphany, but actually it was my beagle.",
+   "role": "body"
+  },
+  {
+   "from": 244147,
+   "to": 245328,
+   "who": "guest",
+   "text": "My beagle",
+   "role": "body"
+  },
+  {
+   "from": 246169,
+   "to": 252225,
+   "who": "guest",
+   "text": "just pushed the door open, stepped into the light, and literally sat down and looked at me.",
+   "role": "body"
+  },
+  {
+   "from": 253486,
+   "to": 257850,
+   "who": "guest",
+   "text": "actually in my first book there's a chapter called Last Night a Beagle Saved My Life.",
+   "role": "body"
+  },
+  {
+   "from": 260841,
+   "to": 266592,
+   "who": "guest",
+   "text": "I don't know to this day whether or not she was saying, don't do it or what's for dinner.",
+   "role": "body"
+  },
+  {
+   "from": 267302,
+   "to": 269203,
+   "who": "guest",
+   "text": "but either way, that was enough.",
+   "role": "body"
+  },
+  {
+   "from": 272784,
+   "to": 275214,
+   "who": "guest",
+   "text": "cried my eyes out, cuddled the dog,",
+   "role": "body"
+  },
+  {
+   "from": 276945,
+   "to": 280365,
+   "who": "guest",
+   "text": "that was the very, very early stages of recovery.",
+   "role": "body"
+  },
+  {
+   "from": 666278,
+   "to": 668449,
+   "who": "guest",
+   "text": "I've been sober now for nearly nine years.",
+   "role": "body"
+  },
+  {
+   "from": 219187,
+   "to": 222780,
+   "who": "guest",
+   "text": "So I would say the breakthrough moment was the day I didn't kill myself.",
+   "role": "body"
+  },
+  {
+   "from": 424364,
+   "to": 431747,
+   "who": "guest",
+   "text": "Fundamentally my advice to anybody feeling that way would be to speak to one person. Speak to one person.",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "MARTIN'S BREAKTHROUGH",
+  "line": "It wasn't resolve. It was my beagle."
+ },
+ "label": {
+  "name": "MARTIN O'TOOLE",
+  "role": "AUTHOR, HOW TO DIE HAPPY"
+ },
+ "cards": [
+  {
+   "v": 256138,
+   "big": "LAST NIGHT A BEAGLE SAVED MY LIFE",
+   "dur_s": 2.4
+  },
+  {
+   "v": 263901,
+   "big": "DON'T DO IT OR WHAT'S FOR DINNER",
+   "dur_s": 2.4
+  },
+  {
+   "v": 666668,
+   "big": "SOBER NOW FOR NEARLY NINE YEARS",
+   "dur_s": 2.0
+  },
+  {
+   "v": 427875,
+   "big": "SPEAK TO ONE PERSON.",
+   "dur_s": 3.0
+  }
+ ],
+ "notes": "OPTION A only (safe cut, no method lines). Caption support line with Lifeline 13 11 14 required. No gun/alcohol/drug B-roll.",
+ "keep": [
+  [
+   127147,
+   179453
+  ],
+  [
+   216687,
+   282865
+  ],
+  [
+   421864,
+   434247
+  ],
+  [
+   663778,
+   670949
+  ]
+ ],
+ "name": "BMP_MARTIN_BM01_MyBeagle",
+ "final": {},
+ "blocks": [
+  [
+   127147,
+   10
+  ],
+  [
+   216687,
+   52316
+  ],
+  [
+   421864,
+   118494
+  ],
+  [
+   663778,
+   130877
+  ]
+ ],
+ "blen": [
+  52306,
+  66178,
+  12383,
+  7171
+ ],
+ "source_duration": 4968723,
+ "source_edit_clone": "6b0823a55ac40158ff98e8b2",
+ "export_id": "6b082628cd39c49ed081b2c6",
+ "export_status": "COMPLETED",
+ "export_title": "BMP MARTIN BM01 source"
+}

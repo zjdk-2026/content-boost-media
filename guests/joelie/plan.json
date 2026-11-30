@@ -1,0 +1,212 @@
+{
+ "guest": "joelie",
+ "edit": "6ad371c7b2043c81da75167d",
+ "pieces": [
+  {
+   "from": 130839,
+   "to": 132581,
+   "who": "zac",
+   "text": "What has been your biggest breakthrough moment?",
+   "role": "question"
+  },
+  {
+   "from": 137658,
+   "to": 143600,
+   "who": "guest",
+   "text": "My biggest breakthrough moment was completely stopping everything,",
+   "role": "body"
+  },
+  {
+   "from": 146241,
+   "to": 147921,
+   "who": "guest",
+   "text": "forcibly made to stop everything.",
+   "role": "body"
+  },
+  {
+   "from": 153183,
+   "to": 156243,
+   "who": "guest",
+   "text": "I was working as a funeral director and mortician and celebrant.",
+   "role": "body"
+  },
+  {
+   "from": 173100,
+   "to": 174101,
+   "who": "guest",
+   "text": "I went into hospital",
+   "role": "body"
+  },
+  {
+   "from": 179867,
+   "to": 181579,
+   "who": "guest",
+   "text": "and then I nearly died.",
+   "role": "body"
+  },
+  {
+   "from": 184321,
+   "to": 189924,
+   "who": "guest",
+   "text": "And then I nearly died again. And just for fun and luck, I nearly died again.",
+   "role": "body"
+  },
+  {
+   "from": 193001,
+   "to": 199690,
+   "who": "guest",
+   "text": "I spent a total of approximately five months living in hospital unexpectedly.",
+   "role": "body"
+  },
+  {
+   "from": 407678,
+   "to": 415001,
+   "who": "guest",
+   "text": "And one was in recovery when they gave me a quadruple dose of medication.",
+   "role": "body"
+  },
+  {
+   "from": 424157,
+   "to": 435209,
+   "who": "guest",
+   "text": "I knew because I was going to respiratory depression and I knew that I had to make a conscious decision whether to lift up my lungs or not,",
+   "role": "body"
+  },
+  {
+   "from": 440295,
+   "to": 445751,
+   "who": "guest",
+   "text": "And those conscious decisions to continue breathing will stay with me forever.",
+   "role": "body"
+  },
+  {
+   "from": 326094,
+   "to": 328375,
+   "who": "guest",
+   "text": "I knew I had to step right away from death.",
+   "role": "body"
+  },
+  {
+   "from": 361283,
+   "to": 370608,
+   "who": "guest",
+   "text": "And out of that grew Cocoon Collection Co. before it even had a name. It became coaching, it became courses, it became a digital business.",
+   "role": "body"
+  },
+  {
+   "from": 475030,
+   "to": 483470,
+   "who": "guest",
+   "text": "I chose to breathe because I've always, always, always believed that there is more",
+   "role": "payoff"
+  }
+ ],
+ "hook": {
+  "kicker": "JOELIE'S BREAKTHROUGH",
+  "line": "I chose to breathe."
+ },
+ "label": {
+  "name": "JOELIE CROSER",
+  "role": "FOUNDER, COCOON COLLECTION CO"
+ },
+ "cards": [
+  {
+   "v": 137658,
+   "big": "COMPLETELY STOPPING EVERYTHING.",
+   "dur_s": 2.5,
+   "dur": 2.5,
+   "t": 4.9
+  },
+  {
+   "v": 184321,
+   "big": "NEARLY DIED. AGAIN.",
+   "dur_s": 2.0,
+   "dur": 2.0
+  },
+  {
+   "v": 194057,
+   "big": "FIVE MONTHS IN HOSPITAL",
+   "dur_s": 2.5,
+   "dur": 2.5
+  },
+  {
+   "v": 413121,
+   "big": "QUADRUPLE DOSE",
+   "dur_s": 2.0,
+   "dur": 2.0
+  },
+  {
+   "v": 326094,
+   "big": "STEP RIGHT AWAY FROM DEATH",
+   "dur_s": 2.2,
+   "dur": 2.2
+  },
+  {
+   "v": 366586,
+   "big": "COACHING. COURSES. DIGITAL BUSINESS.",
+   "dur_s": 3.0,
+   "dur": 3.0
+  }
+ ],
+ "notes": "- Listen checks: 143600>144500, 144850>146241 (\"forcibly for\" removed), 147921>153183 (\"so I had been working as a at this point in time\" removed), 174101>179867 (\"for a minor... procedure\" removed), 181579>184321, 189924>193001 (\"So\" removed), 435209>440295 (repeat removed), 328375 jump to 361283 (\"And out of that\" now follows \"away from death\").\n- Zac says \"Jolly\" before the question at 130459 to 130839; the question cut starts at 130839, so his mispronunciation is out. Never use his intro.\n- Kept out: faith lines (baby Christian, witchcraft, God's hands, 207 to 314 s), disability diagnosis (293 s), single parent and children, suicide discussion.\n- Payoff stops before \"essentially\" (484968).\n- Meaning check: in her answer \"out of that\" points to the butcher's paper list. Here it follows \"step right away from death\", which is the same chain of events, so it stays truthful. If Zac wants it literal, restore 343764-349537 \"And I thought I wrote this massive, massive, massive bit of butcher's paper of all the things that I love doing,\" before the Cocoon line (+5.8 s, total about 80 s).",
+ "keep": [
+  [
+   128339,
+   202190
+  ],
+  [
+   323594,
+   330875
+  ],
+  [
+   358783,
+   373108
+  ],
+  [
+   405178,
+   448251
+  ],
+  [
+   472530,
+   485744
+  ]
+ ],
+ "name": "BMP_JOELIE_BM01_ChoseToBreathe",
+ "final": {
+  "149384": 149480
+ },
+ "source_edit_clone": "6b08215906658040ade31b07",
+ "export_title": "BMP JOELIE BM01 source",
+ "source_duration": 4888250,
+ "blen": [
+  73851,
+  7281,
+  14325,
+  43073,
+  13214
+ ],
+ "blocks": [
+  [
+   128339,
+   10
+  ],
+  [
+   323594,
+   73861
+  ],
+  [
+   358783,
+   81142
+  ],
+  [
+   405178,
+   95467
+  ],
+  [
+   472530,
+   138540
+  ]
+ ],
+ "export_id": "6b082217033588c0a7da9434",
+ "export_status": "COMPLETED"
+}
