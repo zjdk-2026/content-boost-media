@@ -17,7 +17,7 @@
   },
   {
    "from": 83471,
-   "to": 86388,
+   "to": 87261,
    "who": "zac",
    "text": "What has been your biggest breakthrough moment thus far?",
    "role": "question",
@@ -245,7 +245,7 @@
   {
    "v": 100653,
    "big": "70 TO 80 HOURS A WEEK",
-   "dur": 2.0
+   "dur": 2.2
   },
   {
    "v": 112585,
@@ -255,7 +255,7 @@
   },
   {
    "v": 461840,
-   "big": "SLASHED MY HOURS BY ABOUT 60%",
+   "big": "SLASHED MY HOURS BY ABOUT 60%.",
    "small": "MY INCOME WENT DOWN 10%",
    "dur": 3.0
   }
@@ -280,7 +280,10 @@
   ]
  ],
  "name": "BMP_JEREMY_BM01_HeartAttack",
- "final": {},
+ "final": {
+  "5487": 6005,
+  "2220": 2180
+ },
  "blocks": [
   [
    80971,
@@ -316,7 +319,7 @@
   "IF HE STARTED AGAIN."
  ],
  "zac_label": {
-  "v": 85650,
+  "v": 86200,
   "dur": 1.4,
   "y": 960
  }

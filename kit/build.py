@@ -231,6 +231,10 @@ def build(name, brand, plan, hook, labels, cards, end_line):
         end = c['t'] + c['dur']
         nxt = min([b for b in bounds if b > end + 1e-3], default=tt)
         if nxt - end < 0.8: LOG.append(f"card {c['big']} {c['dur']} -> {round(nxt - c['t'], 3)}"); c['dur'] = round(nxt - c['t'], 3)
+    cs = sorted(cards, key=lambda c: c['t'])
+    for a_, b_ in zip(cs, cs[1:]):
+        gap = b_['t'] - (a_['t'] + a_['dur'])
+        if 0 < gap < 0.8: a_['dur'] = round(b_['t'] - a_['t'], 3); LOG.append(f"card {a_['big']} joined to next card")
     co = sum((sg['b'] - sg['a']) / 1000 for sg in segs if sg['seg'] == 0)
     hook['until'] = max(3.2, round(co, 3)); LOG.append(f"hook until {hook['until']}")
     tt = 0.0; eff = []
@@ -248,7 +252,7 @@ def build(name, brand, plan, hook, labels, cards, end_line):
     for i in range(1, len(cards)):
         pe = cards[i - 1]['t'] + cards[i - 1]['dur']
         if cards[i]['t'] < pe + 0.05:
-            room = cards[i]['t'] - 0.05 - cards[i - 1]['t']
+            room = cards[i]['t'] - cards[i - 1]['t']
             if room >= 2.0: cards[i - 1]['dur'] = round(room, 3); LOG.append(f"card {cards[i - 1]['big']} trimmed to {room:.2f}")
             else: LOG.append(f"card {cards[i]['big']} pushed {cards[i]['t']} -> {pe + 0.05:.2f}"); cards[i]['t'] = round(pe + 0.05, 3)
     frz = [(f['t0'], f['t1']) for f in PL.get('freeze', [])]

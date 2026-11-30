@@ -29,19 +29,6 @@
    ]
   },
   {
-   "from": 5932,
-   "to": 8154,
-   "who": "zac",
-   "text": "ask them, what is their biggest breakthrough moment?",
-   "role": "question",
-   "shots": [
-    [
-     5932,
-     "zac"
-    ]
-   ]
-  },
-  {
    "from": 164628,
    "to": 167649,
    "who": "guest",
@@ -378,7 +365,10 @@
   ]
  ],
  "name": "BMP_SHERI_BM01_SurvivalMode",
- "final": {},
+ "final": {
+  "91017": 90917,
+  "92248": 92108
+ },
  "blocks": [
   [
    4123,
@@ -413,16 +403,6 @@
   "THE QUESTIONS SHE SAYS",
   "TO ASK AFTER A LOSS."
  ],
- "zac_label": {
-  "v": 6000,
-  "dur": 2.0,
-  "y": 960
- },
- "blinks": [
-  [
-   3.66,
-   3.84,
-   3.6
-  ]
- ]
+ "blinks": [],
+ "freeze": []
 }
